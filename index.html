@@ -2,6 +2,15 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
+    <!-- Round 4: the app shell must never be served stale after a deploy —
+         the Round-3 bundle was live on the branch while browsers kept
+         executing the cached old index.html (and its old hashed bundle) for
+         ~20 minutes. GitHub Pages sets its own headers, so this meta is a
+         best-effort hint only; the real guard is verifying the served
+         bundle hash after every deploy. -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -163,7 +172,7 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-CaFeEjHZ.js"></script>
+    <script type="module" crossorigin src="./assets/index-BoI0yjYV.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-COiEfhsA.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-charts-CaorAn6c.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-react-Bp4nuvXY.js">
@@ -172,7 +181,7 @@
     <link rel="modulepreload" crossorigin href="./assets/circle-check-DELMic4X.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-firebase-DC712ktO.js">
     <link rel="modulepreload" crossorigin href="./assets/activity-BPfyRCVY.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-Dc9WLWq5.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BukBcbGs.css">
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased selection:bg-emerald-600 selection:text-white">
     <!-- 7 & 8 & 11. Accessible Semantic Crawl Structure: Single Main H1 + H2 Hierarchy + Internal Links -->
@@ -196,7 +205,7 @@
       <div style="min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#030712;color:#ecfdf5;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:24px;">
         <div style="width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#059669,#0d9488);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;box-shadow:0 10px 30px rgba(16,185,129,.35);margin-bottom:14px;">G</div>
         <div style="font-size:18px;font-weight:700;letter-spacing:.2px;">GeoAgri Pro</div>
-        <div style="font-size:12px;color:#94a3b8;margin-top:6px;">جاري تحميل الخريطة والبيانات الحية...</div>
+        <div style="font-size:12px;color:#94a3b8;margin-top:6px;">جاري تحميل الخريطة والبيانات...</div>
       </div>
     </div>
   </body>
