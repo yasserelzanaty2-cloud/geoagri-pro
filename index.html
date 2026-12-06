@@ -7,7 +7,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https: data: blob:; connect-src 'self' https: wss:; worker-src 'self' blob:; child-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;"
+      content="default-src 'self'; script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://server.arcgisonline.com https://services.arcgisonline.com https://wayback.maptiles.arcgis.com https://ic.imagery1.arcgis.com https://gibs.earthdata.nasa.gov https://services.terrascope.be https://wmts.terrascope.be https://tiles.maps.eox.at https://tile.opentopomap.org https://s3.amazonaws.com https://lh3.googleusercontent.com; connect-src 'self' https://api.open-meteo.com https://air-quality-api.open-meteo.com https://rest.isric.org https://power.larc.nasa.gov https://gibs.earthdata.nasa.gov https://server.arcgisonline.com https://services.arcgisonline.com https://wayback.maptiles.arcgis.com https://ic.imagery1.arcgis.com https://elevation3d.arcgis.com https://services.terrascope.be https://wmts.terrascope.be https://tiles.maps.eox.at https://tile.opentopomap.org https://s3.amazonaws.com https://nominatim.openstreetmap.org https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firebaseinstallations.googleapis.com https://generativelanguage.googleapis.com https://api.openai.com https://api.anthropic.com https://api.groq.com https://api.deepseek.com https://openrouter.ai; worker-src 'self' blob:; child-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;"
     />
 
     <!-- 5. Title Tag (Primary SEO Title) -->
@@ -79,8 +79,9 @@
     <meta name="twitter:image" content="https://yasserelzanaty2-cloud.github.io/geoagri-pro/og-image.png" />
     <meta name="twitter:image:alt" content="GeoAgri Pro Platform Preview" />
 
-    <!-- 19. Google Search Console Verification Meta Placeholder -->
-    <meta name="google-site-verification" content="google_search_console_token_geoagri_pro" />
+    <!-- 19. Google Search Console verification removed (Stage 3): the tag
+         carried a placeholder value, not a real verification token. Re-add
+         it with the real token from Search Console when one exists. -->
 
     <!-- 15. Core Web Vitals Optimization & Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -162,13 +163,16 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-BCWeeAW3.js"></script>
+    <script type="module" crossorigin src="./assets/index-r7GXUStS.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-COiEfhsA.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-charts-CaorAn6c.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-react-Bp4nuvXY.js">
     <link rel="modulepreload" crossorigin href="./assets/createLucideIcon-D0_RGNN5.js">
+    <link rel="modulepreload" crossorigin href="./assets/triangle-alert-DTDm5M5l.js">
+    <link rel="modulepreload" crossorigin href="./assets/circle-check-DELMic4X.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-firebase-DC712ktO.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CtGpczws.css">
+    <link rel="modulepreload" crossorigin href="./assets/activity-BPfyRCVY.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-C56CW7pZ.css">
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased selection:bg-emerald-600 selection:text-white">
     <!-- 7 & 8 & 11. Accessible Semantic Crawl Structure: Single Main H1 + H2 Hierarchy + Internal Links -->
@@ -194,6 +198,6 @@
         <div style="font-size:18px;font-weight:700;letter-spacing:.2px;">GeoAgri Pro</div>
         <div style="font-size:12px;color:#94a3b8;margin-top:6px;">جاري تحميل الخريطة والبيانات الحية...</div>
       </div>
-    </div>
+    </div>
   </body>
 </html>
