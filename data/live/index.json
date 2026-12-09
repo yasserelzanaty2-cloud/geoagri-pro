@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:18:26.383Z",
+  "generatedAt": "2026-12-09T06:27:01.242Z",
   "generatedBy": "geoagri-live-data workflow (fetch_live_data.ts)",
   "missingSecrets": [
     "EARTHDATA_PASSWORD",
@@ -9,8 +9,8 @@
   "sources": {
     "cdse": {
       "status": "failed",
-      "reason": "CDSE OAuth failed: CDSE OAuth token HTTP 401 — check CDSE_CLIENT_ID / CDSE_CLIENT_SECRET.",
-      "lastRun": "2026-12-09T04:17:57.751Z",
+      "reason": "CDSE OAuth failed: CDSE OAuth token HTTP 503 — check CDSE_CLIENT_ID / CDSE_CLIENT_SECRET.",
+      "lastRun": "2026-12-09T06:25:32.439Z",
       "scenes": [
         {
           "id": "S2A_MSIL2A_20261208T084251_N0513_R064_T36RTT_20261208T120805",
@@ -89,7 +89,7 @@
     "earthdata": {
       "status": "missing-secret",
       "reason": "Secret EARTHDATA_USERNAME / EARTHDATA_PASSWORD not configured — HLS scene search works anonymously, band download needs Earthdata Login.",
-      "lastRun": "2026-12-09T04:17:56.245Z",
+      "lastRun": "2026-12-09T06:25:31.743Z",
       "scenes": [
         {
           "id": "HLS.S30.T36RTS.2026327T083251.v2.0",
@@ -168,19 +168,19 @@
     "gee": {
       "status": "missing-secret",
       "reason": "Secret GEE_SERVICE_ACCOUNT_JSON not configured — Service Account JSON key from the Earth Engine Cloud project.",
-      "lastRun": "2026-12-09T04:18:26.383Z",
+      "lastRun": "2026-12-09T06:27:01.242Z",
       "scenes": []
     },
     "earth-explorer": {
       "status": "failed",
       "reason": "EarthExplorer M2M failed: This operation was aborted",
-      "lastRun": "2026-12-09T04:18:26.383Z",
+      "lastRun": "2026-12-09T06:27:01.242Z",
       "scenes": []
     },
     "sentinel-hub": {
       "status": "failed",
-      "reason": "Sentinel Hub OAuth worked but no parcel means returned. fayoum-oasis-loam: Statistical API HTTP 400",
-      "lastRun": "2026-12-09T04:18:00.349Z",
+      "reason": "Sentinel Hub OAuth worked but no parcel means returned. mit-ghamr-delta: Statistical API HTTP 400 — Output dataMask requested but missing from function setup(); bir-al-abd-sinai: Statistical API HTTP 400 — Output dataMask requested but missing from function setup(); west-minya-reclamation: Statistical API HTTP 400 — Output dataMask requested but missing from function setup(); fayoum-oasis-loam: Statistical API HTTP 400 — Output dataMask requested but missing from function setup()",
+      "lastRun": "2026-12-09T06:25:37.245Z",
       "scenes": []
     }
   },
