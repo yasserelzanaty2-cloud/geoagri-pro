@@ -1,16 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T06:27:01.242Z",
+  "generatedAt": "2026-12-09T20:40:45.930417+00:00",
   "generatedBy": "geoagri-live-data workflow (fetch_live_data.ts)",
-  "missingSecrets": [
-    "EARTHDATA_PASSWORD",
-    "GEE_SERVICE_ACCOUNT_JSON"
-  ],
+  "missingSecrets": [],
   "sources": {
     "cdse": {
       "status": "failed",
-      "reason": "CDSE OAuth failed: CDSE OAuth token HTTP 503 — check CDSE_CLIENT_ID / CDSE_CLIENT_SECRET.",
-      "lastRun": "2026-12-09T06:25:32.439Z",
+      "reason": "CDSE OAuth failed: CDSE OAuth token HTTP 401 — check CDSE_CLIENT_ID / CDSE_CLIENT_SECRET.",
+      "lastRun": "2026-12-09T20:31:17.667Z",
       "scenes": [
         {
           "id": "S2A_MSIL2A_20261208T084251_N0513_R064_T36RTT_20261208T120805",
@@ -31,6 +28,12 @@
           "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261208T084251_N0513_R064_T36RUU_20261208T120805"
         },
         {
+          "id": "S2A_MSIL2A_20261208T084251_N0513_R064_T36RUV_20261208T120805",
+          "datetime": "2026-12-08T08:42:51.024000Z",
+          "cloudCoverPct": 38,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261208T084251_N0513_R064_T36RUV_20261208T120805"
+        },
+        {
           "id": "S2B_MSIL2A_20261208T083249_N0513_R021_T36RTT_20261208T110326",
           "datetime": "2026-12-08T08:32:49.024000Z",
           "cloudCoverPct": 9,
@@ -43,10 +46,28 @@
           "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261208T083249_N0513_R021_T36RTS_20261208T110326"
         },
         {
+          "id": "S2B_MSIL2A_20261208T083249_N0513_R021_T36RVV_20261208T110326",
+          "datetime": "2026-12-08T08:32:49.024000Z",
+          "cloudCoverPct": 61,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261208T083249_N0513_R021_T36RVV_20261208T110326"
+        },
+        {
+          "id": "S2B_MSIL2A_20261208T083249_N0513_R021_T36RWV_20261208T110326",
+          "datetime": "2026-12-08T08:32:49.024000Z",
+          "cloudCoverPct": 93,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261208T083249_N0513_R021_T36RWV_20261208T110326"
+        },
+        {
           "id": "S2B_MSIL2A_20261208T083249_N0513_R021_T36RUU_20261208T110326",
           "datetime": "2026-12-08T08:32:49.024000Z",
           "cloudCoverPct": 50,
           "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261208T083249_N0513_R021_T36RUU_20261208T110326"
+        },
+        {
+          "id": "S2B_MSIL2A_20261208T083249_N0513_R021_T36RUV_20261208T110326",
+          "datetime": "2026-12-08T08:32:49.024000Z",
+          "cloudCoverPct": 52,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261208T083249_N0513_R021_T36RUV_20261208T110326"
         },
         {
           "id": "S2C_MSIL2A_20261206T084331_N0513_R064_T36RTT_20261206T121555",
@@ -59,37 +80,13 @@
           "datetime": "2026-12-06T08:43:31.024000Z",
           "cloudCoverPct": 0,
           "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261206T084331_N0513_R064_T36RTS_20261206T121555"
-        },
-        {
-          "id": "S2C_MSIL2A_20261206T084331_N0513_R064_T36RUU_20261206T121555",
-          "datetime": "2026-12-06T08:43:31.024000Z",
-          "cloudCoverPct": 4,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261206T084331_N0513_R064_T36RUU_20261206T121555"
-        },
-        {
-          "id": "S2C_MSIL2A_20261206T084331_N0513_R064_T36RUV_20261206T121555",
-          "datetime": "2026-12-06T08:43:31.024000Z",
-          "cloudCoverPct": 22,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261206T084331_N0513_R064_T36RUV_20261206T121555"
-        },
-        {
-          "id": "S2A_MSIL2A_20261205T083511_N0513_R021_T36RVV_20261205T132358",
-          "datetime": "2026-12-05T08:35:11.024000Z",
-          "cloudCoverPct": 57,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261205T083511_N0513_R021_T36RVV_20261205T132358"
-        },
-        {
-          "id": "S2A_MSIL2A_20261205T083511_N0513_R021_T36RWV_20261205T132358",
-          "datetime": "2026-12-05T08:35:11.024000Z",
-          "cloudCoverPct": 35,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261205T083511_N0513_R021_T36RWV_20261205T132358"
         }
       ]
     },
     "earthdata": {
-      "status": "missing-secret",
-      "reason": "Secret EARTHDATA_USERNAME / EARTHDATA_PASSWORD not configured — HLS scene search works anonymously, band download needs Earthdata Login.",
-      "lastRun": "2026-12-09T06:25:31.743Z",
+      "status": "failed",
+      "reason": "Earthdata Login token could not be obtained (EDL token list HTTP 401) — check EARTHDATA_USERNAME / EARTHDATA_PASSWORD (a wrong password, or two valid tokens already existing, both fail here). No HLS band could be read without a token.",
+      "lastRun": "2026-12-09T20:31:16.665Z",
       "scenes": [
         {
           "id": "HLS.S30.T36RTS.2026327T083251.v2.0",
@@ -166,23 +163,309 @@
       ]
     },
     "gee": {
-      "status": "missing-secret",
-      "reason": "Secret GEE_SERVICE_ACCOUNT_JSON not configured — Service Account JSON key from the Earth Engine Cloud project.",
-      "lastRun": "2026-12-09T06:27:01.242Z",
+      "status": "failed",
+      "reason": "GEE compute failed: Project clever-circlet-494509-s0 is not registered to use Earth Engine. Visit https://console.cloud.google.com/earth-engine/configuration?project=clever-circlet-494509-s0 to register your project. See https://developers.google.com/earth-engine/guides/access for more details.",
+      "lastRun": "2026-12-09T20:40:45.930417+00:00",
       "scenes": []
     },
     "earth-explorer": {
-      "status": "failed",
-      "reason": "EarthExplorer M2M failed: This operation was aborted",
-      "lastRun": "2026-12-09T06:27:01.242Z",
-      "scenes": []
+      "status": "partial",
+      "reason": "EarthExplorer M2M: Landsat Collection 2 scene lists recorded (dates + download via EarthExplorer). Pixel NDVI is NOT computed here: a full Landsat scene is ~1 GB, beyond a runner per-parcel budget — use CDSE / HLS / GEE for pixels.",
+      "lastRun": "2026-12-09T20:40:40.602Z",
+      "scenes": [
+        {
+          "id": "LC09_L2SP_012029_20261208_20261209_02_T1",
+          "datetime": "",
+          "cloudCoverPct": 18,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012028_20261208_20261209_02_T1",
+          "datetime": "",
+          "cloudCoverPct": 51,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012027_20261208_20261209_02_T1",
+          "datetime": "",
+          "cloudCoverPct": 87,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012026_20261208_20261209_02_T2",
+          "datetime": "",
+          "cloudCoverPct": 80,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012025_20261208_20261209_02_T2",
+          "datetime": "",
+          "cloudCoverPct": 95,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012024_20261208_20261209_02_T2",
+          "datetime": "",
+          "cloudCoverPct": 100,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012029_20261208_20261209_02_T1",
+          "datetime": "",
+          "cloudCoverPct": 18,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012028_20261208_20261209_02_T1",
+          "datetime": "",
+          "cloudCoverPct": 51,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012027_20261208_20261209_02_T1",
+          "datetime": "",
+          "cloudCoverPct": 87,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012026_20261208_20261209_02_T2",
+          "datetime": "",
+          "cloudCoverPct": 80,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012025_20261208_20261209_02_T2",
+          "datetime": "",
+          "cloudCoverPct": 95,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        },
+        {
+          "id": "LC09_L2SP_012024_20261208_20261209_02_T2",
+          "datetime": "",
+          "cloudCoverPct": 100,
+          "itemUrl": "https://earthexplorer.usgs.gov/"
+        }
+      ]
     },
     "sentinel-hub": {
-      "status": "failed",
-      "reason": "Sentinel Hub OAuth worked but no parcel means returned. mit-ghamr-delta: Statistical API HTTP 400 — Output dataMask requested but missing from function setup(); bir-al-abd-sinai: Statistical API HTTP 400 — Output dataMask requested but missing from function setup(); west-minya-reclamation: Statistical API HTTP 400 — Output dataMask requested but missing from function setup(); fayoum-oasis-loam: Statistical API HTTP 400 — Output dataMask requested but missing from function setup()",
-      "lastRun": "2026-12-09T06:25:37.245Z",
+      "status": "live",
+      "reason": "Sentinel Hub Statistical API: parcel means computed for 4/4 parcels (S2L2A, 10 m). Trial limits apply (30-day trial, then paid) — see the Round 17 log.",
+      "lastRun": "2026-12-09T20:31:23.704Z",
       "scenes": []
     }
   },
-  "parcels": {}
+  "parcels": {
+    "mit-ghamr-delta": {
+      "geometryHash": "gh4aae441a",
+      "indices": {
+        "NDVI": {
+          "zoneId": "mit-ghamr-delta",
+          "geometryHash": "gh4aae441a",
+          "index": "NDVI",
+          "value": 0.406,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-11-18",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:16.336Z",
+          "computation": "(B08-B04)/(B08+B04) — Sentinel Hub Statistical API (S2L2A)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-11-18)."
+        },
+        "NDMI": {
+          "zoneId": "mit-ghamr-delta",
+          "geometryHash": "gh4aae441a",
+          "index": "NDMI",
+          "value": 0.063,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-11-18",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:16.336Z",
+          "computation": "(B08-B11)/(B08+B11) — Sentinel Hub Statistical API (S2L2A)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-11-18)."
+        },
+        "NDRE": {
+          "zoneId": "mit-ghamr-delta",
+          "geometryHash": "gh4aae441a",
+          "index": "NDRE",
+          "value": 0.243,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-11-18",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:16.336Z",
+          "computation": "(B08-B05)/(B08+B05) — Sentinel Hub Statistical API (S2L2A, B05 20m)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-11-18)."
+        }
+      }
+    },
+    "bir-al-abd-sinai": {
+      "geometryHash": "gh9dae92fb",
+      "indices": {
+        "NDVI": {
+          "zoneId": "bir-al-abd-sinai",
+          "geometryHash": "gh9dae92fb",
+          "index": "NDVI",
+          "value": 0.1,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-11-25",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:18.011Z",
+          "computation": "(B08-B04)/(B08+B04) — Sentinel Hub Statistical API (S2L2A)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-11-25)."
+        },
+        "NDMI": {
+          "zoneId": "bir-al-abd-sinai",
+          "geometryHash": "gh9dae92fb",
+          "index": "NDMI",
+          "value": -0.082,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-11-25",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:18.011Z",
+          "computation": "(B08-B11)/(B08+B11) — Sentinel Hub Statistical API (S2L2A)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-11-25)."
+        },
+        "NDRE": {
+          "zoneId": "bir-al-abd-sinai",
+          "geometryHash": "gh9dae92fb",
+          "index": "NDRE",
+          "value": 0.039,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-11-25",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:18.011Z",
+          "computation": "(B08-B05)/(B08+B05) — Sentinel Hub Statistical API (S2L2A, B05 20m)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-11-25)."
+        }
+      }
+    },
+    "west-minya-reclamation": {
+      "geometryHash": "gh8fb06e47",
+      "indices": {
+        "NDVI": {
+          "zoneId": "west-minya-reclamation",
+          "geometryHash": "gh8fb06e47",
+          "index": "NDVI",
+          "value": 0.109,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-12-08",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:21.009Z",
+          "computation": "(B08-B04)/(B08+B04) — Sentinel Hub Statistical API (S2L2A)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-12-08)."
+        },
+        "NDMI": {
+          "zoneId": "west-minya-reclamation",
+          "geometryHash": "gh8fb06e47",
+          "index": "NDMI",
+          "value": -0.069,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-12-08",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:21.009Z",
+          "computation": "(B08-B11)/(B08+B11) — Sentinel Hub Statistical API (S2L2A)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-12-08)."
+        },
+        "NDRE": {
+          "zoneId": "west-minya-reclamation",
+          "geometryHash": "gh8fb06e47",
+          "index": "NDRE",
+          "value": 0.044,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-12-08",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:21.009Z",
+          "computation": "(B08-B05)/(B08+B05) — Sentinel Hub Statistical API (S2L2A, B05 20m)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-12-08)."
+        }
+      }
+    },
+    "fayoum-oasis-loam": {
+      "geometryHash": "gh74a448a5",
+      "indices": {
+        "NDVI": {
+          "zoneId": "fayoum-oasis-loam",
+          "geometryHash": "gh74a448a5",
+          "index": "NDVI",
+          "value": 0.631,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-12-08",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:23.704Z",
+          "computation": "(B08-B04)/(B08+B04) — Sentinel Hub Statistical API (S2L2A)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-12-08)."
+        },
+        "NDMI": {
+          "zoneId": "fayoum-oasis-loam",
+          "geometryHash": "gh74a448a5",
+          "index": "NDMI",
+          "value": 0.258,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-12-08",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:23.704Z",
+          "computation": "(B08-B11)/(B08+B11) — Sentinel Hub Statistical API (S2L2A)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-12-08)."
+        },
+        "NDRE": {
+          "zoneId": "fayoum-oasis-loam",
+          "geometryHash": "gh74a448a5",
+          "index": "NDRE",
+          "value": 0.418,
+          "unit": "index",
+          "source": "sentinel-2-l2a",
+          "satellite": "Sentinel-2",
+          "acquisitionDate": "2026-12-08",
+          "cloudCoverPct": null,
+          "resolutionM": 10,
+          "quality": "measured",
+          "asOf": "2026-12-09T20:31:23.704Z",
+          "computation": "(B08-B05)/(B08+B05) — Sentinel Hub Statistical API (S2L2A, B05 20m)",
+          "note": "Sentinel Hub Statistical API — mean over the parcel polygon, newest low-cloud day in the last 30 days (2026-12-08)."
+        }
+      }
+    }
+  }
 }
