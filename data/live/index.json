@@ -1,26 +1,53 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T19:07:43.263Z",
+  "generatedAt": "2026-12-09T04:18:26.383Z",
   "generatedBy": "geoagri-live-data workflow (fetch_live_data.ts)",
   "missingSecrets": [
-    "CDSE_CLIENT_ID",
-    "CDSE_CLIENT_SECRET",
-    "CDSE_S3_ACCESS_KEY",
-    "CDSE_S3_SECRET_KEY",
-    "EARTHDATA_USERNAME",
     "EARTHDATA_PASSWORD",
-    "EARTH_EXPLORER_USERNAME",
-    "EARTH_EXPLORER_APP_TOKEN",
-    "GEE_SERVICE_ACCOUNT_JSON",
-    "SENTINEL_HUB_CLIENT_ID",
-    "SENTINEL_HUB_CLIENT_SECRET"
+    "GEE_SERVICE_ACCOUNT_JSON"
   ],
   "sources": {
     "cdse": {
-      "status": "missing-secret",
-      "reason": "Secret CDSE_CLIENT_ID / CDSE_CLIENT_SECRET not configured — scene search works anonymously, band download needs OAuth. (Pixel download additionally needs CDSE_S3_ACCESS_KEY / CDSE_S3_SECRET_KEY: STAC band hrefs are s3:// URLs, not HTTPS.)",
-      "lastRun": "2026-12-06T19:07:41.268Z",
+      "status": "failed",
+      "reason": "CDSE OAuth failed: CDSE OAuth token HTTP 401 — check CDSE_CLIENT_ID / CDSE_CLIENT_SECRET.",
+      "lastRun": "2026-12-09T04:17:57.751Z",
       "scenes": [
+        {
+          "id": "S2A_MSIL2A_20261208T084251_N0513_R064_T36RTT_20261208T120805",
+          "datetime": "2026-12-08T08:42:51.024000Z",
+          "cloudCoverPct": 18,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261208T084251_N0513_R064_T36RTT_20261208T120805"
+        },
+        {
+          "id": "S2A_MSIL2A_20261208T084251_N0513_R064_T36RTS_20261208T120805",
+          "datetime": "2026-12-08T08:42:51.024000Z",
+          "cloudCoverPct": 0,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261208T084251_N0513_R064_T36RTS_20261208T120805"
+        },
+        {
+          "id": "S2A_MSIL2A_20261208T084251_N0513_R064_T36RUU_20261208T120805",
+          "datetime": "2026-12-08T08:42:51.024000Z",
+          "cloudCoverPct": 77,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261208T084251_N0513_R064_T36RUU_20261208T120805"
+        },
+        {
+          "id": "S2B_MSIL2A_20261208T083249_N0513_R021_T36RTT_20261208T110326",
+          "datetime": "2026-12-08T08:32:49.024000Z",
+          "cloudCoverPct": 9,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261208T083249_N0513_R021_T36RTT_20261208T110326"
+        },
+        {
+          "id": "S2B_MSIL2A_20261208T083249_N0513_R021_T36RTS_20261208T110326",
+          "datetime": "2026-12-08T08:32:49.024000Z",
+          "cloudCoverPct": 0,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261208T083249_N0513_R021_T36RTS_20261208T110326"
+        },
+        {
+          "id": "S2B_MSIL2A_20261208T083249_N0513_R021_T36RUU_20261208T110326",
+          "datetime": "2026-12-08T08:32:49.024000Z",
+          "cloudCoverPct": 50,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261208T083249_N0513_R021_T36RUU_20261208T110326"
+        },
         {
           "id": "S2C_MSIL2A_20261206T084331_N0513_R064_T36RTT_20261206T121555",
           "datetime": "2026-12-06T08:43:31.024000Z",
@@ -40,6 +67,12 @@
           "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261206T084331_N0513_R064_T36RUU_20261206T121555"
         },
         {
+          "id": "S2C_MSIL2A_20261206T084331_N0513_R064_T36RUV_20261206T121555",
+          "datetime": "2026-12-06T08:43:31.024000Z",
+          "cloudCoverPct": 22,
+          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261206T084331_N0513_R064_T36RUV_20261206T121555"
+        },
+        {
           "id": "S2A_MSIL2A_20261205T083511_N0513_R021_T36RVV_20261205T132358",
           "datetime": "2026-12-05T08:35:11.024000Z",
           "cloudCoverPct": 57,
@@ -50,56 +83,26 @@
           "datetime": "2026-12-05T08:35:11.024000Z",
           "cloudCoverPct": 35,
           "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261205T083511_N0513_R021_T36RWV_20261205T132358"
-        },
-        {
-          "id": "S2A_MSIL2A_20261205T083511_N0513_R021_T36RUU_20261205T132358",
-          "datetime": "2026-12-05T08:35:11.024000Z",
-          "cloudCoverPct": 12,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261205T083511_N0513_R021_T36RUU_20261205T132358"
-        },
-        {
-          "id": "S2A_MSIL2A_20261205T083511_N0513_R021_T36RUV_20261205T132358",
-          "datetime": "2026-12-05T08:35:11.024000Z",
-          "cloudCoverPct": 64,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261205T083511_N0513_R021_T36RUV_20261205T132358"
-        },
-        {
-          "id": "S2C_MSIL2A_20261203T083321_N0513_R021_T36RTT_20261203T120932",
-          "datetime": "2026-12-03T08:33:21.025000Z",
-          "cloudCoverPct": 10,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261203T083321_N0513_R021_T36RTT_20261203T120932"
-        },
-        {
-          "id": "S2C_MSIL2A_20261203T083321_N0513_R021_T36RTS_20261203T120932",
-          "datetime": "2026-12-03T08:33:21.025000Z",
-          "cloudCoverPct": 18,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261203T083321_N0513_R021_T36RTS_20261203T120932"
-        },
-        {
-          "id": "S2C_MSIL2A_20261203T083321_N0513_R021_T36RVV_20261203T120932",
-          "datetime": "2026-12-03T08:33:21.025000Z",
-          "cloudCoverPct": 31,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261203T083321_N0513_R021_T36RVV_20261203T120932"
-        },
-        {
-          "id": "S2C_MSIL2A_20261203T083321_N0513_R021_T36RWV_20261203T120932",
-          "datetime": "2026-12-03T08:33:21.025000Z",
-          "cloudCoverPct": 38,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261203T083321_N0513_R021_T36RWV_20261203T120932"
-        },
-        {
-          "id": "S2C_MSIL2A_20261203T083321_N0513_R021_T36RUU_20261203T120932",
-          "datetime": "2026-12-03T08:33:21.025000Z",
-          "cloudCoverPct": 3,
-          "itemUrl": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261203T083321_N0513_R021_T36RUU_20261203T120932"
         }
       ]
     },
     "earthdata": {
       "status": "missing-secret",
       "reason": "Secret EARTHDATA_USERNAME / EARTHDATA_PASSWORD not configured — HLS scene search works anonymously, band download needs Earthdata Login.",
-      "lastRun": "2026-12-06T19:07:43.263Z",
+      "lastRun": "2026-12-09T04:17:56.245Z",
       "scenes": [
+        {
+          "id": "HLS.S30.T36RTS.2026327T083251.v2.0",
+          "datetime": "2026-11-23T08:42:24.263Z",
+          "cloudCoverPct": 0,
+          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTS.2026327T083251.v2.0"
+        },
+        {
+          "id": "HLS.S30.T36RTS.2026325T084159.v2.0",
+          "datetime": "2026-11-21T08:52:22.433Z",
+          "cloudCoverPct": 33,
+          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTS.2026325T084159.v2.0"
+        },
         {
           "id": "HLS.L30.T36RTS.2026323T082423.v2.0",
           "datetime": "2026-11-19T08:24:23.532Z",
@@ -107,10 +110,40 @@
           "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSL30_2.0/items/HLS.L30.T36RTS.2026323T082423.v2.0"
         },
         {
+          "id": "HLS.L30.T36RTT.2026323T082359.v2.0",
+          "datetime": "2026-11-19T08:23:59.637Z",
+          "cloudCoverPct": 0,
+          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSL30_2.0/items/HLS.L30.T36RTT.2026323T082359.v2.0"
+        },
+        {
+          "id": "HLS.S30.T36RTT.2026322T084151.v2.0",
+          "datetime": "2026-11-18T08:52:11.447Z",
+          "cloudCoverPct": 0,
+          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTT.2026322T084151.v2.0"
+        },
+        {
           "id": "HLS.S30.T36RTS.2026322T083139.v2.0",
           "datetime": "2026-11-18T08:42:26.390Z",
           "cloudCoverPct": 1,
           "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTS.2026322T083139.v2.0"
+        },
+        {
+          "id": "HLS.S30.T36RTT.2026322T083139.v2.0",
+          "datetime": "2026-11-18T08:42:11.744Z",
+          "cloudCoverPct": 1,
+          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTT.2026322T083139.v2.0"
+        },
+        {
+          "id": "HLS.S30.T36RVV.2026322T083139.v2.0",
+          "datetime": "2026-11-18T08:41:35.926Z",
+          "cloudCoverPct": 1,
+          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RVV.2026322T083139.v2.0"
+        },
+        {
+          "id": "HLS.S30.T36RWV.2026322T083139.v2.0",
+          "datetime": "2026-11-18T08:41:31.905Z",
+          "cloudCoverPct": 6,
+          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RWV.2026322T083139.v2.0"
         },
         {
           "id": "HLS.L30.T36RTS.2026322T083037.v2.0",
@@ -125,71 +158,29 @@
           "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSL30_2.0/items/HLS.L30.T36RTT.2026322T083013.v2.0"
         },
         {
-          "id": "HLS.S30.T36RTS.2026320T084221.v2.0",
-          "datetime": "2026-11-16T08:52:18.758Z",
+          "id": "HLS.L30.T36RUU.2026322T083013.v2.0",
+          "datetime": "2026-11-18T08:30:13.385Z",
           "cloudCoverPct": 0,
-          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTS.2026320T084221.v2.0"
-        },
-        {
-          "id": "HLS.S30.T36RTT.2026320T084221.v2.0",
-          "datetime": "2026-11-16T08:52:04.209Z",
-          "cloudCoverPct": 3,
-          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTT.2026320T084221.v2.0"
-        },
-        {
-          "id": "HLS.S30.T36RUV.2026319T083521.v2.0",
-          "datetime": "2026-11-15T08:41:43.350Z",
-          "cloudCoverPct": 27,
-          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RUV.2026319T083521.v2.0"
-        },
-        {
-          "id": "HLS.S30.T36RVV.2026319T083521.v2.0",
-          "datetime": "2026-11-15T08:41:39.973Z",
-          "cloudCoverPct": 17,
-          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RVV.2026319T083521.v2.0"
-        },
-        {
-          "id": "HLS.S30.T36RWV.2026319T083521.v2.0",
-          "datetime": "2026-11-15T08:41:35.955Z",
-          "cloudCoverPct": 8,
-          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RWV.2026319T083521.v2.0"
-        },
-        {
-          "id": "HLS.S30.T36RTS.2026317T083211.v2.0",
-          "datetime": "2026-11-13T08:42:22.608Z",
-          "cloudCoverPct": 0,
-          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTS.2026317T083211.v2.0"
-        },
-        {
-          "id": "HLS.S30.T36RTT.2026317T083211.v2.0",
-          "datetime": "2026-11-13T08:42:07.964Z",
-          "cloudCoverPct": 0,
-          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RTT.2026317T083211.v2.0"
-        },
-        {
-          "id": "HLS.S30.T36RUV.2026317T083211.v2.0",
-          "datetime": "2026-11-13T08:41:35.515Z",
-          "cloudCoverPct": 34,
-          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSS30_2.0/items/HLS.S30.T36RUV.2026317T083211.v2.0"
+          "itemUrl": "https://cmr.earthdata.nasa.gov/stac/LPCLOUD/collections/HLSL30_2.0/items/HLS.L30.T36RUU.2026322T083013.v2.0"
         }
       ]
     },
     "gee": {
       "status": "missing-secret",
       "reason": "Secret GEE_SERVICE_ACCOUNT_JSON not configured — Service Account JSON key from the Earth Engine Cloud project.",
-      "lastRun": "2026-12-06T19:07:43.263Z",
+      "lastRun": "2026-12-09T04:18:26.383Z",
       "scenes": []
     },
     "earth-explorer": {
-      "status": "missing-secret",
-      "reason": "Secret EARTH_EXPLORER_USERNAME / EARTH_EXPLORER_APP_TOKEN not configured — M2M scene search needs the EROS username + an M2M Application Token (ers.cr.usgs.gov -> profile -> Create Application Token). The old password /login endpoint is retired by USGS.",
-      "lastRun": "2026-12-06T19:07:38.844Z",
+      "status": "failed",
+      "reason": "EarthExplorer M2M failed: This operation was aborted",
+      "lastRun": "2026-12-09T04:18:26.383Z",
       "scenes": []
     },
     "sentinel-hub": {
-      "status": "missing-secret",
-      "reason": "Secret SENTINEL_HUB_CLIENT_ID / SENTINEL_HUB_CLIENT_SECRET not configured — Statistical API needs OAuth.",
-      "lastRun": "2026-12-06T19:07:38.845Z",
+      "status": "failed",
+      "reason": "Sentinel Hub OAuth worked but no parcel means returned. fayoum-oasis-loam: Statistical API HTTP 400",
+      "lastRun": "2026-12-09T04:18:00.349Z",
       "scenes": []
     }
   },
