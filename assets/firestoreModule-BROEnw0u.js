@@ -1,0 +1,1 @@
+export{d as collection,t as deleteDoc,f as doc,n as getDoc,r as getDocFromServer,i as getDocs,p as getFirestore,a as onSnapshot,o as query,m as serverTimestamp,s as setDoc,c as updateDoc,l as where,u as writeBatch}from"./vendor-firestore-a2AZYog-.js";
