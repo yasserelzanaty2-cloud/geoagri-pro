@@ -29,7 +29,7 @@
  */
 'use strict';
 
-var SW_VERSION = 'r72-v1';
+var SW_VERSION = 'r79-v1';
 var SW_CACHE_PREFIX = 'geoagri-';
 var CACHE_STATIC = SW_CACHE_PREFIX + 'static-' + SW_VERSION;
 var CACHE_SHELL = SW_CACHE_PREFIX + 'shell-' + SW_VERSION;
@@ -208,12 +208,17 @@ self.addEventListener('fetch', function (event) {
   /* network-first: navigation shell + baked live data. The cached
    * copy is served ONLY when the network fetch rejects (offline);
    * an HTTP error status from the server is returned as-is, never
-   * masked by a stale cache entry. */
+   * masked by a stale cache entry.
+   * Round 79: fetch with cache:'no-cache' so the HTTP cache
+   * (GitHub Pages max-age=600) can never hand back a pre-deploy
+   * shell referencing deleted chunk hashes — revalidation returns
+   * 304 when unchanged and the new shell right after a deploy.
+   * Mirrors SW_NETWORK_FIRST_FETCH_CACHE in round72Sw.ts. */
   var shellKey = decision.shell
     ? new URL('index.html', self.registration.scope).href
     : request.url;
   event.respondWith(
-    fetch(request)
+    fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' })
       .then(function (response) {
         if (isCacheable(response)) {
           event.waitUntil(
