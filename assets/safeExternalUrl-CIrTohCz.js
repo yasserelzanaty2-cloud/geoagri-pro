@@ -1,0 +1,1 @@
+function e(e){if(!e)return`#`;try{let t=new URL(e.trim());return t.protocol===`https:`?t.href:`#`}catch{return`#`}}export{e as t};
