@@ -35,7 +35,7 @@
  */
 'use strict';
 
-var SW_VERSION = 'r101-v1';
+var SW_VERSION = 'r103-v1';
 /* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
 var SW_STATIC_MAX_ENTRIES = 80;
 var SW_CESIUM_REVALIDATE_AFTER_MS = 24 * 60 * 60 * 1000;
@@ -48,7 +48,7 @@ var CACHE_CESIUM = SW_CACHE_PREFIX + 'cesium-' + SW_VERSION;
  * cache name is NOT versioned: tiles survive deploys, bounded by
  * LRU + TTL. It is in CURRENT_CACHES so activation never purges it. */
 var CACHE_TILES = 'geoagri-tiles-v1';
-var SW_TILE_MAX_ENTRIES = 600;
+var SW_TILE_MAX_ENTRIES = 2400; // R103: 600 evicted a city between two visits
 var SW_TILE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 var SW_TILE_FETCH_TIMEOUT_MS = 5000;
 var SW_TILE_PLACEHOLDER_BYTES = 2521;
