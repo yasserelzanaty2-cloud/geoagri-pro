@@ -17,9 +17,15 @@
  *    the URL is the version, so a cached entry can never be stale.
  *  - cesiumStatic/* (unhashed): stale-while-revalidate, so a Cesium
  *    upgrade converges after at most one load.
- *  - Cross-origin (tiles/weather/satellite/Firebase/AI/fonts),
- *    non-GET and Range requests: passthrough — respondWith is never
- *    called, nothing is stored or replayed. Live data stays live.
+ *  - Cross-origin weather/satellite/Firebase/AI/fonts, non-GET and
+ *    Range requests: passthrough — respondWith is never called,
+ *    nothing is stored or replayed. Live data stays live.
+ *  - Round 101 exception: Esri raster TILES loaded with CORS (the
+ *    3D stage's <img crossOrigin=anonymous>) are cache-first in a
+ *    persistent tile cache (seen tiles only, LRU cap, 7-day TTL,
+ *    2,521-byte grey placeholder never stored, heal ?gh= bypass).
+ *    Tiles are a published mosaic, not live measurements. Mirrors
+ *    round72Sw.ts tile rules; pinned by round72Sw.test.ts.
  *  - No precache, no skipWaiting: a new SW waits for tabs to close;
  *    the old SW + network-first navigation still delivers the newest
  *    bundle to open tabs, and activation-time purging can never
@@ -29,7 +35,7 @@
  */
 'use strict';
 
-var SW_VERSION = 'r97-v1';
+var SW_VERSION = 'r101-v1';
 /* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
 var SW_STATIC_MAX_ENTRIES = 80;
 var SW_CESIUM_REVALIDATE_AFTER_MS = 24 * 60 * 60 * 1000;
@@ -38,7 +44,17 @@ var SW_CACHE_PREFIX = 'geoagri-';
 var CACHE_STATIC = SW_CACHE_PREFIX + 'static-' + SW_VERSION;
 var CACHE_SHELL = SW_CACHE_PREFIX + 'shell-' + SW_VERSION;
 var CACHE_CESIUM = SW_CACHE_PREFIX + 'cesium-' + SW_VERSION;
-var CURRENT_CACHES = [CACHE_STATIC, CACHE_SHELL, CACHE_CESIUM];
+/* Round 101 mirrors of round72Sw.ts tile-cache constants. The tile
+ * cache name is NOT versioned: tiles survive deploys, bounded by
+ * LRU + TTL. It is in CURRENT_CACHES so activation never purges it. */
+var CACHE_TILES = 'geoagri-tiles-v1';
+var SW_TILE_MAX_ENTRIES = 600;
+var SW_TILE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+var SW_TILE_FETCH_TIMEOUT_MS = 5000;
+var SW_TILE_PLACEHOLDER_BYTES = 2521;
+var SW_TILE_HOSTS = ['server.arcgisonline.com', 'services.arcgisonline.com'];
+var SW_TILE_PATH_RE = /^\/ArcGIS\/rest\/services\/.+\/MapServer\/tile\/\d+\/\d+\/\d+$/;
+var CURRENT_CACHES = [CACHE_STATIC, CACHE_SHELL, CACHE_CESIUM, CACHE_TILES];
 
 var HASHED_ASSET_RE =
   /\/assets\/[^/]+-[A-Za-z0-9_-]{8}\.(?:js|mjs|css|wasm|json|png|jpe?g|gif|svg|webp|avif|woff2?|ttf)$/;
@@ -55,7 +71,26 @@ function classify(request) {
   } catch (e) {
     return null;
   }
-  if (url.origin !== self.location.origin) return null;
+  /* Round 101: Esri tile cache (CORS loads only). Mirrors
+   * tileCacheKeyForUrl() in round72Sw.ts: official hosts, tile
+   * path, no query (heal ?gh= must reach the network), key
+   * normalised to the primary host. */
+  if (url.origin !== self.location.origin) {
+    if (
+      request.mode === 'cors' &&
+      url.protocol === 'https:' &&
+      SW_TILE_HOSTS.indexOf(url.hostname) !== -1 &&
+      SW_TILE_PATH_RE.test(url.pathname) &&
+      !url.search
+    ) {
+      return {
+        strategy: 'tile-cache-first',
+        cacheName: CACHE_TILES,
+        cacheKey: 'https://' + SW_TILE_HOSTS[0] + url.pathname,
+      };
+    }
+    return null;
+  }
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return null;
 
   var scopePath = new URL(self.registration.scope).pathname;
@@ -152,6 +187,57 @@ function pruneStaticCache(keepUrl) {
     .catch(function () {});
 }
 
+/* Round 101: prune the tile cache to the newest entries (LRU by
+ * insertion order; a re-put refreshes position). Housekeeping
+ * only: any failure leaves the cache as-is. */
+function pruneTileCache(keepKey) {
+  return caches
+    .open(CACHE_TILES)
+    .then(function (cache) {
+      return cache.keys().then(function (requests) {
+        if (requests.length <= SW_TILE_MAX_ENTRIES) return null;
+        var excess = requests.length - SW_TILE_MAX_ENTRIES;
+        var deletions = [];
+        for (var i = 0; i < requests.length && deletions.length < excess; i++) {
+          if (requests[i].url === keepKey) continue;
+          deletions.push(cache.delete(requests[i]));
+        }
+        return Promise.all(deletions);
+      });
+    })
+    .catch(function () {});
+}
+
+/* Round 101: may this tile response be stored? Mirrors
+ * isCacheableTileResponse() in round72Sw.ts. The body is read from
+ * a clone so the placeholder size check never consumes the
+ * response the page is waiting for. */
+function storeTileIfCacheable(cacheKey, response) {
+  if (!response || response.status !== 200) return Promise.resolve();
+  if (response.type !== 'cors' && response.type !== 'basic') {
+    return Promise.resolve();
+  }
+  var contentType = response.headers.get('content-type') || '';
+  if (contentType && contentType.toLowerCase().indexOf('image/') !== 0) {
+    return Promise.resolve();
+  }
+  return response
+    .clone()
+    .arrayBuffer()
+    .then(function (buf) {
+      if (!buf || buf.byteLength <= 0) return null;
+      if (buf.byteLength === SW_TILE_PLACEHOLDER_BYTES) return null;
+      return putInCache(CACHE_TILES, cacheKey, stampedCopy(response.clone())).then(
+        function () {
+          return pruneTileCache(cacheKey);
+        }
+      );
+    })
+    .catch(function () {
+      /* Unreadable body: serve the tile, store nothing. */
+    });
+}
+
 self.addEventListener('install', function () {
   /* No precache (the asset list is only known from index.html, and a
    * precached shell is exactly the stale-bundle trap), and NO
@@ -197,6 +283,57 @@ self.addEventListener('fetch', function (event) {
   if (!decision) return; /* Passthrough: do not call respondWith. */
 
   var request = event.request;
+
+  if (decision.strategy === 'tile-cache-first') {
+    /* Round 101: fresh cached tile wins with zero network; a miss
+     * or expired entry fetches with a bounded budget so a stalled
+     * SW fetch fails into the page's <img> retry discipline instead
+     * of holding the tile past its 6 s timeout. Any cache-layer
+     * failure degrades to a plain network fetch. */
+    event.respondWith(
+      caches
+        .match(decision.cacheKey, { cacheName: CACHE_TILES })
+        .then(function (cached) {
+          if (cached) {
+            var at = cachedAtMs(cached);
+            if (at !== null && Date.now() - at < SW_TILE_TTL_MS) {
+              return cached;
+            }
+          }
+          var controller =
+            typeof AbortController !== 'undefined'
+              ? new AbortController()
+              : null;
+          var timer = controller
+            ? setTimeout(function () {
+                controller.abort();
+              }, SW_TILE_FETCH_TIMEOUT_MS)
+            : null;
+          return fetch(
+            request,
+            controller ? { signal: controller.signal } : undefined
+          )
+            .then(function (response) {
+              if (timer) clearTimeout(timer);
+              event.waitUntil(
+                storeTileIfCacheable(decision.cacheKey, response)
+              );
+              return response;
+            })
+            .catch(function (err) {
+              if (timer) clearTimeout(timer);
+              /* Expired cached tile beats a failed network: the
+               * mosaic tile is still the honest paint. */
+              if (cached) return cached;
+              throw err;
+            });
+        })
+        .catch(function () {
+          return fetch(request);
+        })
+    );
+    return;
+  }
 
   if (decision.strategy === 'cache-first') {
     event.respondWith(
