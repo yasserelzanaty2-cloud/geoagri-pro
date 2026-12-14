@@ -29,7 +29,11 @@
  */
 'use strict';
 
-var SW_VERSION = 'r79-v1';
+var SW_VERSION = 'r97-v1';
+/* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
+var SW_STATIC_MAX_ENTRIES = 80;
+var SW_CESIUM_REVALIDATE_AFTER_MS = 24 * 60 * 60 * 1000;
+var SW_CACHED_AT_HEADER = 'x-geoagri-cached-at';
 var SW_CACHE_PREFIX = 'geoagri-';
 var CACHE_STATIC = SW_CACHE_PREFIX + 'static-' + SW_VERSION;
 var CACHE_SHELL = SW_CACHE_PREFIX + 'shell-' + SW_VERSION;
@@ -100,6 +104,54 @@ function putInCache(cacheName, key, response) {
     });
 }
 
+/* Round 97: stamp a response copy with its cache time so cesiumStatic
+ * revalidation can throttle to daily per asset. Failure = store the
+ * plain response (it then revalidates next visit, as before). */
+function stampedCopy(response) {
+  try {
+    var headers = new Headers(response.headers);
+    headers.set(SW_CACHED_AT_HEADER, String(Date.now()));
+    return new Response(response.body, {
+      status: response.status,
+      statusText: response.statusText,
+      headers: headers,
+    });
+  } catch (e) {
+    return response;
+  }
+}
+
+function cachedAtMs(response) {
+  try {
+    var raw = response.headers.get(SW_CACHED_AT_HEADER);
+    var parsed = raw === null ? NaN : Number(raw);
+    return isFinite(parsed) ? parsed : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+/* Round 97: prune the hashed-asset cache to the newest entries.
+ * Mirrors planStaticCachePrune() in round72Sw.ts. Housekeeping only:
+ * any failure leaves the cache as-is. */
+function pruneStaticCache(keepUrl) {
+  return caches
+    .open(CACHE_STATIC)
+    .then(function (cache) {
+      return cache.keys().then(function (requests) {
+        if (requests.length <= SW_STATIC_MAX_ENTRIES) return null;
+        var excess = requests.length - SW_STATIC_MAX_ENTRIES;
+        var deletions = [];
+        for (var i = 0; i < requests.length && deletions.length < excess; i++) {
+          if (requests[i].url === keepUrl) continue;
+          deletions.push(cache.delete(requests[i]));
+        }
+        return Promise.all(deletions);
+      });
+    })
+    .catch(function () {});
+}
+
 self.addEventListener('install', function () {
   /* No precache (the asset list is only known from index.html, and a
    * precached shell is exactly the stale-bundle trap), and NO
@@ -155,7 +207,11 @@ self.addEventListener('fetch', function (event) {
           return fetch(request).then(function (response) {
             if (isCacheable(response)) {
               event.waitUntil(
-                putInCache(decision.cacheName, request, response.clone())
+                putInCache(decision.cacheName, request, response.clone()).then(
+                  function () {
+                    return pruneStaticCache(request.url);
+                  }
+                )
               );
             }
             return response;
@@ -175,13 +231,25 @@ self.addEventListener('fetch', function (event) {
       caches
         .match(request, { cacheName: decision.cacheName })
         .then(function (cached) {
+          /* Round 97: a fresh-enough cached Cesium asset is served
+           * WITHOUT a background re-fetch (was: every visit). An
+           * unstamped/old entry revalidates exactly as before. */
+          if (cached) {
+            var at = cachedAtMs(cached);
+            if (
+              at !== null &&
+              Date.now() - at < SW_CESIUM_REVALIDATE_AFTER_MS
+            ) {
+              return cached;
+            }
+          }
           var network = fetch(request)
             .then(function (response) {
               if (isCacheable(response)) {
                 return putInCache(
                   decision.cacheName,
                   request,
-                  response.clone()
+                  stampedCopy(response.clone())
                 ).then(function () {
                   return response;
                 });
