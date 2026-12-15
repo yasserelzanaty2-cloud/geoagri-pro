@@ -35,7 +35,7 @@
  */
 'use strict';
 
-var SW_VERSION = 'r104-v1';
+var SW_VERSION = 'r106-v1';
 /* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
 var SW_STATIC_MAX_ENTRIES = 80;
 var SW_CESIUM_REVALIDATE_AFTER_MS = 24 * 60 * 60 * 1000;
