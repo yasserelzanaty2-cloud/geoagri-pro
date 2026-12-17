@@ -35,9 +35,10 @@
  */
 'use strict';
 
-var SW_VERSION = 'r125-v1';
+var SW_VERSION = 'r126-v1';
 /* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
 var SW_STATIC_MAX_ENTRIES = 80;
+var SW_ASSET_FETCH_TIMEOUT_MS = 10000; /* Round 126 mirror */
 var SW_CESIUM_REVALIDATE_AFTER_MS = 24 * 60 * 60 * 1000;
 var SW_CACHED_AT_HEADER = 'x-geoagri-cached-at';
 var SW_CACHE_PREFIX = 'geoagri-';
@@ -273,6 +274,32 @@ self.addEventListener('activate', function (event) {
   );
 });
 
+
+/* Round 126: bounded hashed-asset fetch with one fresh retry.
+ * A dead socket must not hold a module fetch forever: abort at
+ * SW_ASSET_FETCH_TIMEOUT_MS, then retry once bypassing the HTTP
+ * cache (new connection). Second failure rejects to the page,
+ * whose lazy-chunk recovery reload is the next line of defence. */
+function fetchAssetWithRetry(request) {
+  function attempt(init) {
+    var controller =
+      typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = controller
+      ? setTimeout(function () { controller.abort(); }, SW_ASSET_FETCH_TIMEOUT_MS)
+      : null;
+    var opts = {};
+    if (init) { for (var k in init) opts[k] = init[k]; }
+    if (controller) opts.signal = controller.signal;
+    return fetch(request, opts).then(
+      function (r) { if (timer) clearTimeout(timer); return r; },
+      function (e) { if (timer) clearTimeout(timer); throw e; }
+    );
+  }
+  return attempt(null).catch(function () {
+    return attempt({ cache: 'reload' });
+  });
+}
+
 self.addEventListener('fetch', function (event) {
   var decision;
   try {
@@ -341,7 +368,7 @@ self.addEventListener('fetch', function (event) {
         .match(request, { cacheName: decision.cacheName })
         .then(function (cached) {
           if (cached) return cached;
-          return fetch(request).then(function (response) {
+          return fetchAssetWithRetry(request).then(function (response) {
             if (isCacheable(response)) {
               event.waitUntil(
                 putInCache(decision.cacheName, request, response.clone()).then(
