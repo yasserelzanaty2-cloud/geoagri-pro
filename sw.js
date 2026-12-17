@@ -35,7 +35,7 @@
  */
 'use strict';
 
-var SW_VERSION = 'r126-v1';
+var SW_VERSION = 'r127-v1';
 /* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
 var SW_STATIC_MAX_ENTRIES = 80;
 var SW_ASSET_FETCH_TIMEOUT_MS = 10000; /* Round 126 mirror */
@@ -241,8 +241,12 @@ function storeTileIfCacheable(cacheKey, response) {
 
 self.addEventListener('install', function () {
   /* No precache (the asset list is only known from index.html, and a
-   * precached shell is exactly the stale-bundle trap), and NO
-   * skipWaiting: this version activates once existing tabs close. */
+   * precached shell is exactly the stale-bundle trap). Round 127:
+   * skipWaiting so a device stuck behind a foreign/stale SW reaches
+   * this version on the next navigation instead of waiting for every
+   * tab to close; navigation is network-first, so claiming never
+   * swaps a running bundle mid-session. */
+  self.skipWaiting();
 });
 
 self.addEventListener('activate', function (event) {
@@ -250,17 +254,31 @@ self.addEventListener('activate', function (event) {
     caches
       .keys()
       .then(function (names) {
+        var scopePath = new URL(self.registration.scope).pathname;
         return Promise.all(
-          names
-            .filter(function (name) {
-              return (
-                name.indexOf(SW_CACHE_PREFIX) === 0 &&
-                CURRENT_CACHES.indexOf(name) === -1
-              );
-            })
-            .map(function (name) {
+          names.map(function (name) {
+            if (CURRENT_CACHES.indexOf(name) !== -1) return null;
+            if (name.indexOf(SW_CACHE_PREFIX) === 0) {
               return caches.delete(name);
-            })
+            }
+            /* Round 127: purge foreign caches holding _next entries
+             * under this scope (a previous non-Vite app's shell);
+             * other origins'/apps' caches are left alone. */
+            return caches
+              .open(name)
+              .then(function (cache) {
+                return cache.keys();
+              })
+              .then(function (requests) {
+                var foreign = requests.some(function (req) {
+                  return req.url.indexOf(scopePath + '_next/') !== -1;
+                });
+                return foreign ? caches.delete(name) : null;
+              })
+              .catch(function () {
+                return null;
+              });
+          })
         );
       })
       .catch(function () {
