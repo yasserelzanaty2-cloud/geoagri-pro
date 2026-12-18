@@ -35,7 +35,7 @@
  */
 'use strict';
 
-var SW_VERSION = 'r137-v1';
+var SW_VERSION = 'r138-v1';
 /* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
 var SW_STATIC_MAX_ENTRIES = 80;
 var SW_ASSET_FETCH_TIMEOUT_MS = 10000; /* Round 126 mirror */
