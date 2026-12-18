@@ -35,16 +35,19 @@
  */
 'use strict';
 
-var SW_VERSION = 'r138-v1';
+var SW_VERSION = 'r139-v1';
 /* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
-var SW_STATIC_MAX_ENTRIES = 80;
+var SW_STATIC_MAX_ENTRIES = 120;
 var SW_ASSET_FETCH_TIMEOUT_MS = 10000; /* Round 126 mirror */
 var SW_CESIUM_REVALIDATE_AFTER_MS = 24 * 60 * 60 * 1000;
 var SW_CACHED_AT_HEADER = 'x-geoagri-cached-at';
 var SW_CACHE_PREFIX = 'geoagri-';
-var CACHE_STATIC = SW_CACHE_PREFIX + 'static-' + SW_VERSION;
+/* R139: hashed assets are immutable by name — cache survives deploys
+ * (like tiles) so unchanged chunks (Cesium!) are not re-downloaded
+ * after every publish. Pruned by entry cap. Shell stays versioned. */
+var CACHE_STATIC = SW_CACHE_PREFIX + 'static-v1';
 var CACHE_SHELL = SW_CACHE_PREFIX + 'shell-' + SW_VERSION;
-var CACHE_CESIUM = SW_CACHE_PREFIX + 'cesium-' + SW_VERSION;
+var CACHE_CESIUM = SW_CACHE_PREFIX + 'cesium-v1';
 /* Round 101 mirrors of round72Sw.ts tile-cache constants. The tile
  * cache name is NOT versioned: tiles survive deploys, bounded by
  * LRU + TTL. It is in CURRENT_CACHES so activation never purges it. */
