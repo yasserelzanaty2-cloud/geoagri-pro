@@ -4,8 +4,8 @@
  "declared_global_accuracy": 0.738,
  "quality": "model-estimate",
  "offset_correction": "subtract 1000 DN when processing baseline >= 04.00",
- "generated_at": "2026-12-27T07:12:39Z",
- "elapsed_s": 92.6,
+ "generated_at": "2026-12-27T08:15:13Z",
+ "elapsed_s": 62.5,
  "parcels": [
   {
    "farm": "مزرعتي 1",
