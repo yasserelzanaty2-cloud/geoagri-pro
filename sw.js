@@ -35,7 +35,7 @@
  */
 'use strict';
 
-var SW_VERSION = 'r155-v1';
+var SW_VERSION = 'r156-v1';
 /* Round 97 mirrors of round72Sw.ts constants (pinned by tests). */
 var SW_STATIC_MAX_ENTRIES = 120;
 var SW_ASSET_FETCH_TIMEOUT_MS = 10000; /* Round 126 mirror */
@@ -52,13 +52,14 @@ var CACHE_CESIUM = SW_CACHE_PREFIX + 'cesium-v1';
  * cache name is NOT versioned: tiles survive deploys, bounded by
  * LRU + TTL. It is in CURRENT_CACHES so activation never purges it. */
 var CACHE_TILES = 'geoagri-tiles-v1';
+var CACHE_PYRAMID = 'geoagri-spatial-pyramid-v1';
 var SW_TILE_MAX_ENTRIES = 2400; // R103: 600 evicted a city between two visits
 var SW_TILE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 var SW_TILE_FETCH_TIMEOUT_MS = 5000;
 var SW_TILE_PLACEHOLDER_BYTES = 2521;
 var SW_TILE_HOSTS = ['server.arcgisonline.com', 'services.arcgisonline.com'];
 var SW_TILE_PATH_RE = /^\/ArcGIS\/rest\/services\/.+\/MapServer\/tile\/\d+\/\d+\/\d+$/;
-var CURRENT_CACHES = [CACHE_STATIC, CACHE_SHELL, CACHE_CESIUM, CACHE_TILES];
+var CURRENT_CACHES = [CACHE_STATIC, CACHE_SHELL, CACHE_CESIUM, CACHE_TILES, CACHE_PYRAMID];
 
 var HASHED_ASSET_RE =
   /\/assets\/[^/]+-[A-Za-z0-9_-]{8}\.(?:js|mjs|css|wasm|json|png|jpe?g|gif|svg|webp|avif|woff2?|ttf)$/;
@@ -111,7 +112,7 @@ function classify(request) {
   ) {
     return { strategy: 'network-first', cacheName: CACHE_SHELL, shell: true };
   }
-  if (rel === 'data/live/index.json') {
+  if (rel === 'data/live/index.json' || rel === 'data/dynamic-world.json') {
     return { strategy: 'network-first', cacheName: CACHE_SHELL, shell: false };
   }
   if (HASHED_ASSET_RE.test(url.pathname)) {
