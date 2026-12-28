@@ -1,0 +1,1 @@
+var e=4200.833,t=e/1e3;export{e as n,t};
