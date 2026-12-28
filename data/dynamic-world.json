@@ -4,8 +4,8 @@
  "declared_global_accuracy": 0.738,
  "quality": "model-estimate",
  "offset_correction": "subtract 1000 DN when processing baseline >= 04.00",
- "generated_at": "2026-12-27T08:15:13Z",
- "elapsed_s": 62.5,
+ "generated_at": "2026-12-27T19:24:15Z",
+ "elapsed_s": 72.5,
  "parcels": [
   {
    "farm": "مزرعتي 1",
@@ -46,9 +46,9 @@
   },
   {
    "farm": "مزرعة كفر الشيخ (50 فدان)",
-   "scene": "S2A_36RTV_20261225_0_L1C",
-   "datetime": "2026-12-25T08:41:40.334000Z",
-   "cloud_pct": 1.74756202953855,
+   "scene": "S2C_36RTV_20261226_0_L1C",
+   "datetime": "2026-12-26T08:51:38.873000Z",
+   "cloud_pct": 0.175251575144077,
    "processing_baseline": 5.13,
    "offset_1000_applied": true,
    "grid": [
@@ -68,17 +68,17 @@
     "snow_and_ice": 0.0
    },
    "mean_probability": {
-    "water": 0.0352,
+    "water": 0.0385,
     "trees": 0.0385,
-    "grass": 0.0332,
-    "flooded_vegetation": 0.0378,
-    "crops": 0.0285,
-    "shrub_and_scrub": 0.0507,
-    "built": 0.6595,
-    "bare": 0.0737,
-    "snow_and_ice": 0.043
+    "grass": 0.0326,
+    "flooded_vegetation": 0.0336,
+    "crops": 0.0305,
+    "shrub_and_scrub": 0.0492,
+    "built": 0.6846,
+    "bare": 0.0565,
+    "snow_and_ice": 0.0359
    },
-   "mean_confidence": 0.6595,
+   "mean_confidence": 0.6846,
    "dominant": "built"
   },
   {
