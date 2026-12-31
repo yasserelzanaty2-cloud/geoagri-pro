@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:11:02.987451+00:00",
+  "generatedAt": "2026-12-31T01:32:26.167222+00:00",
   "generatedBy": "geoagri-live-data workflow (fetch_live_data.ts)",
   "missingSecrets": [],
   "sources": {
     "cdse": {
       "status": "partial",
       "reason": "CDSE OAuth unavailable (CDSE OAuth token HTTP 401) — anonymous CDSE scene catalog kept; open-source Earth Search STAC & Planetary Computer serve Sentinel-2 L2A pixels without OAuth.",
-      "lastRun": "2026-12-30T20:51:49.439Z",
+      "lastRun": "2026-12-31T01:12:34.924Z",
       "scenes": [
         {
           "id": "S2C_MSIL2A_20261230T082341_N0513_R121_T36RWU_20261230T110845",
@@ -86,7 +86,7 @@
     "earthdata": {
       "status": "live",
       "reason": "NASA HLS v2 (open-source Planetary Computer hls2-s30/hls2-l30, free no-key): 32 harmonized 30 m scenes indexed (newest 2026-12-28). Earthdata Login unavailable (EDL token list HTTP 401) — switched to open-source Planetary Computer HLS v2.",
-      "lastRun": "2026-12-30T20:51:55.558Z",
+      "lastRun": "2026-12-31T01:12:42.599Z",
       "scenes": [
         {
           "id": "HLS.S30.T35RNK.2026362T084301.v2.0",
@@ -165,84 +165,84 @@
     "gee": {
       "status": "failed",
       "reason": "GEE compute failed: Project clever-circlet-494509-s0 is not registered to use Earth Engine. Visit https://console.cloud.google.com/earth-engine/configuration?project=clever-circlet-494509-s0 to register your project. See https://developers.google.com/earth-engine/guides/access for more details.",
-      "lastRun": "2026-12-30T21:11:02.987451+00:00",
+      "lastRun": "2026-12-31T01:32:26.167222+00:00",
       "scenes": []
     },
     "earth-explorer": {
       "status": "partial",
       "reason": "EarthExplorer M2M: Landsat Collection 2 scene lists recorded (dates + download via EarthExplorer). Pixel NDVI is NOT computed here: a full Landsat scene is ~1 GB, beyond a runner per-parcel budget — use CDSE / HLS / GEE for pixels.",
-      "lastRun": "2026-12-30T21:10:57.762Z",
+      "lastRun": "2026-12-31T01:32:17.879Z",
       "scenes": [
         {
-          "id": "LC09_L2SP_001051_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008054_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 6,
+          "cloudCoverPct": 19,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001050_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008052_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 12,
+          "cloudCoverPct": 4,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001049_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008048_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 39,
+          "cloudCoverPct": 10,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001048_20261227_20261228_02_T2",
+          "id": "LC09_L2SP_008047_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 11,
+          "cloudCoverPct": 4,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001028_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008046_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 71,
+          "cloudCoverPct": 3,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001027_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008045_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 82,
+          "cloudCoverPct": 15,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001051_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008054_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 6,
+          "cloudCoverPct": 19,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001050_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008052_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 12,
+          "cloudCoverPct": 4,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001049_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008048_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 39,
+          "cloudCoverPct": 10,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001048_20261227_20261228_02_T2",
+          "id": "LC09_L2SP_008047_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 11,
+          "cloudCoverPct": 4,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001028_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008046_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 71,
+          "cloudCoverPct": 3,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         },
         {
-          "id": "LC09_L2SP_001027_20261227_20261228_02_T1",
+          "id": "LC09_L2SP_008045_20261228_20261229_02_T1",
           "datetime": "",
-          "cloudCoverPct": 82,
+          "cloudCoverPct": 15,
           "itemUrl": "https://earthexplorer.usgs.gov/"
         }
       ]
@@ -250,20 +250,50 @@
     "sentinel-hub": {
       "status": "live",
       "reason": "Sentinel Hub Statistical API: parcel means computed for 8/8 parcels (S2L2A; NDVI 10 m, NDMI/NDRE 20 m bands). Trial limits apply (30-day trial, then paid) — see the Round 17 log.",
-      "lastRun": "2026-12-30T20:52:04.913Z",
+      "lastRun": "2026-12-31T01:12:40.570Z",
       "scenes": []
     },
     "planet": {
       "status": "partial",
       "reason": "Planet Data API: 0 real PlanetScope scenes listed (newest low-cloud per parcel), but no parcel NDVI could be computed — the analytic asset did not activate or no pixels read. No value was invented.",
-      "lastRun": "2026-12-30T20:51:44.380Z",
+      "lastRun": "2026-12-31T01:12:30.897Z",
       "scenes": []
     },
     "sentinel-1": {
       "status": "live",
-      "reason": "Sentinel-1 SAR (open-source Planetary Computer RTC gamma0, free no-key): 36 cloud-independent radar scenes indexed (newest pass 2026-12-28). Calibrated gamma0 SAR parcel measurements (7/8): zone-1795343507145-535: VV=-12.16dB, VH=-18.95dB, RVI=0.693 (2026-12-24) · zone-1795712089570-100: VV=-4.81dB, VH=-10.49dB, RVI=0.852 (2026-12-25) · zone-1795712092202-115: VV=-3.45dB, VH=-11.37dB, RVI=0.556 (2026-12-18) · zone-1796015532414-260: VV=-12.59dB, VH=-21.01dB, RVI=0.504 (2026-12-25). SAR measures VV/VH radar backscatter & RVI canopy/roughness proxy, not optical NDVI.",
-      "lastRun": "2026-12-30T20:52:09.225Z",
+      "reason": "Sentinel-1 SAR (open-source Planetary Computer RTC gamma0, free no-key): 38 cloud-independent radar scenes indexed (newest pass 2026-12-30). Calibrated gamma0 SAR parcel measurements (7/8): zone-1795343507145-535: VV=-12.17dB, VH=-19.27dB, RVI=0.652 (2026-12-30) · zone-1795712089570-100: VV=-4.81dB, VH=-10.49dB, RVI=0.852 (2026-12-25) · zone-1795712092202-115: VV=-3.54dB, VH=-11.55dB, RVI=0.546 (2026-12-30) · zone-1796015532414-260: VV=-12.42dB, VH=-21.39dB, RVI=0.45 (2026-12-29). SAR measures VV/VH radar backscatter & RVI canopy/roughness proxy, not optical NDVI.",
+      "lastRun": "2026-12-31T01:12:53.905Z",
       "scenes": [
+        {
+          "id": "S1C_IW_GRDH_1SDV_20261230T155545_20261230T155610_011006_0160D8_rtc",
+          "datetime": "2026-12-30T15:55:57.991863Z",
+          "cloudCoverPct": null,
+          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20261230T155545_20261230T155610_011006_0160D8_rtc"
+        },
+        {
+          "id": "S1C_IW_GRDH_1SDV_20261230T155455_20261230T155520_011006_0160D8_rtc",
+          "datetime": "2026-12-30T15:55:07.991618Z",
+          "cloudCoverPct": null,
+          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20261230T155455_20261230T155520_011006_0160D8_rtc"
+        },
+        {
+          "id": "S1C_IW_GRDH_1SDV_20261230T155430_20261230T155455_011006_0160D8_rtc",
+          "datetime": "2026-12-30T15:54:42.991497Z",
+          "cloudCoverPct": null,
+          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20261230T155430_20261230T155455_011006_0160D8_rtc"
+        },
+        {
+          "id": "S1C_IW_GRDH_1SDV_20261230T155405_20261230T155430_011006_0160D8_rtc",
+          "datetime": "2026-12-30T15:54:17.991375Z",
+          "cloudCoverPct": null,
+          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20261230T155405_20261230T155430_011006_0160D8_rtc"
+        },
+        {
+          "id": "S1D_IW_GRDH_1SDV_20261229T160428_20261229T160453_006122_00BDDD_rtc",
+          "datetime": "2026-12-29T16:04:41.154226Z",
+          "cloudCoverPct": null,
+          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20261229T160428_20261229T160453_006122_00BDDD_rtc"
+        },
         {
           "id": "S1C_IW_GRDH_1SDV_20261228T161136_20261228T161201_010977_015FE4_rtc",
           "datetime": "2026-12-28T16:11:49.253983Z",
@@ -305,43 +335,13 @@
           "datetime": "2026-12-24T15:56:10.773353Z",
           "cloudCoverPct": null,
           "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20261224T155558_20261224T155623_006049_00BB51_rtc"
-        },
-        {
-          "id": "S1D_IW_GRDH_1SDV_20261224T155503_20261224T155533_006049_00BB51_rtc",
-          "datetime": "2026-12-24T15:55:18.622582Z",
-          "cloudCoverPct": null,
-          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20261224T155503_20261224T155533_006049_00BB51_rtc"
-        },
-        {
-          "id": "S1C_IW_GRDH_1SDV_20261223T160417_20261223T160442_010904_015D6C_rtc",
-          "datetime": "2026-12-23T16:04:29.666152Z",
-          "cloudCoverPct": null,
-          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20261223T160417_20261223T160442_010904_015D6C_rtc"
-        },
-        {
-          "id": "S1C_IW_GRDH_1SDV_20261223T160302_20261223T160327_010904_015D6C_rtc",
-          "datetime": "2026-12-23T16:03:14.666357Z",
-          "cloudCoverPct": null,
-          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20261223T160302_20261223T160327_010904_015D6C_rtc"
-        },
-        {
-          "id": "S1C_IW_GRDH_1SDV_20261221T034325_20261221T034350_010867_015C1D_rtc",
-          "datetime": "2026-12-21T03:43:38.318662Z",
-          "cloudCoverPct": null,
-          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20261221T034325_20261221T034350_010867_015C1D_rtc"
-        },
-        {
-          "id": "S1D_IW_GRDH_1SDV_20261219T154808_20261219T154833_005976_00B8C3_rtc",
-          "datetime": "2026-12-19T15:48:20.940360Z",
-          "cloudCoverPct": null,
-          "itemUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20261219T154808_20261219T154833_005976_00B8C3_rtc"
         }
       ]
     },
     "earth-search": {
       "status": "live",
       "reason": "Earth Search STAC (free, no key): Sentinel-2 Collection-1 L2A COG parcel means computed for 8/8 parcels (10 m NDVI, SCL cloud-masked).",
-      "lastRun": "2026-12-30T20:51:51.939Z",
+      "lastRun": "2026-12-31T01:12:39.577Z",
       "scenes": [
         {
           "id": "S2C_T36RVQ_20261230T083233_L2A",
@@ -420,7 +420,7 @@
     "planetary-computer": {
       "status": "live",
       "reason": "Planetary Computer STAC (free, no key, anonymous SAS): Landsat Collection 2 (L1–L9 open archive; L4–L9 L2 30 m surface reflectance) parcel means for 8/8 parcels (QA_PIXEL cloud-masked); Sentinel-2 search checked, Earth Search already had the newest pass. Notes: zone-1795712089570-100: scene LC09_L2SP_177039_20261212_02_T1 cloud-masked coverage 0/235 below half the parcel; zone-1795712092202-115: scene LC09_L2SP_174043_20261223_02_T1 cloud-masked coverage 0/234 below half the parcel; zone-1795712092202-115: scene LC09_L2SP_175043_20261214_02_T1 cloud-masked coverage 0/234 below half the parcel.",
-      "lastRun": "2026-12-30T20:52:17.214Z",
+      "lastRun": "2026-12-31T01:12:59.363Z",
       "scenes": [
         {
           "id": "S2C_MSIL2A_20261230T082341_R121_T36RVQ_20261230T120107",
@@ -513,7 +513,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.156Z",
+          "asOf": "2026-12-31T01:12:32.531Z",
           "computation": "(B08-B04)/(B08+B04) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 10508 بكسل صالح من 10508 (محجوب بالغيوم 0؛ وسيط 0.265، p10 0.144، p90 0.393) · مشهد S2B_T36RTT_20261228T083748_L2A · غيوم المشهد 0%"
         },
@@ -529,7 +529,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.156Z",
+          "asOf": "2026-12-31T01:12:32.531Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 10508 بكسل صالح من 10508 (محجوب بالغيوم 0؛ وسيط 0.03، p10 -0.057، p90 0.103) · مشهد S2B_T36RTT_20261228T083748_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -545,7 +545,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.156Z",
+          "asOf": "2026-12-31T01:12:32.531Z",
           "computation": "(B03-B08)/(B03+B08) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 10508 بكسل صالح من 10508 (محجوب بالغيوم 0؛ وسيط -0.388، p10 -0.493، p90 -0.278) · مشهد S2B_T36RTT_20261228T083748_L2A · غيوم المشهد 0%"
         },
@@ -561,7 +561,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.156Z",
+          "asOf": "2026-12-31T01:12:32.531Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 10508 بكسل صالح من 10508 (محجوب بالغيوم 0؛ وسيط 0.03، p10 -0.057، p90 0.103) · مشهد S2B_T36RTT_20261228T083748_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -577,7 +577,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.156Z",
+          "asOf": "2026-12-31T01:12:32.531Z",
           "computation": "(B08-B05)/(B08+B05) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 10508 بكسل صالح من 10508 (محجوب بالغيوم 0؛ وسيط 0.175، p10 0.075، p90 0.27) · مشهد S2B_T36RTT_20261228T083748_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -593,7 +593,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.156Z",
+          "asOf": "2026-12-31T01:12:32.531Z",
           "computation": "((B08-B04)/(B08+B04+0.5))*1.5 — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 10508 بكسل صالح من 10508 (محجوب بالغيوم 0؛ وسيط 0.203، p10 0.118، p90 0.276) · مشهد S2B_T36RTT_20261228T083748_L2A · غيوم المشهد 0%"
         },
@@ -609,7 +609,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.156Z",
+          "asOf": "2026-12-31T01:12:32.531Z",
           "computation": "2.5*(B08-B04)/(B08+6*B04-7.5*B02+1) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 10508 بكسل صالح من 10508 (محجوب بالغيوم 0؛ وسيط 0.196، p10 0.111، p90 0.27) · مشهد S2B_T36RTT_20261228T083748_L2A · غيوم المشهد 0%"
         }
@@ -630,7 +630,7 @@
           "cloudCoverPct": 12,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.247Z",
+          "asOf": "2026-12-31T01:12:32.173Z",
           "computation": "(B08-B04)/(B08+B04) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2091 بكسل صالح من 2091 (محجوب بالغيوم 0؛ وسيط 0.118، p10 0.042، p90 0.27) · مشهد S2A_T36RUV_20261228T084255_L2A · غيوم المشهد 12%"
         },
@@ -646,7 +646,7 @@
           "cloudCoverPct": 12,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.247Z",
+          "asOf": "2026-12-31T01:12:32.173Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2091 بكسل صالح من 2091 (محجوب بالغيوم 0؛ وسيط -0.056، p10 -0.24، p90 0.075) · مشهد S2A_T36RUV_20261228T084255_L2A · غيوم المشهد 12% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -662,7 +662,7 @@
           "cloudCoverPct": 12,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.247Z",
+          "asOf": "2026-12-31T01:12:32.173Z",
           "computation": "(B03-B08)/(B03+B08) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2091 بكسل صالح من 2091 (محجوب بالغيوم 0؛ وسيط -0.227، p10 -0.389، p90 -0.128) · مشهد S2A_T36RUV_20261228T084255_L2A · غيوم المشهد 12%"
         },
@@ -678,7 +678,7 @@
           "cloudCoverPct": 12,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.247Z",
+          "asOf": "2026-12-31T01:12:32.173Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2091 بكسل صالح من 2091 (محجوب بالغيوم 0؛ وسيط -0.056، p10 -0.24، p90 0.075) · مشهد S2A_T36RUV_20261228T084255_L2A · غيوم المشهد 12% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -694,7 +694,7 @@
           "cloudCoverPct": 12,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.247Z",
+          "asOf": "2026-12-31T01:12:32.173Z",
           "computation": "(B08-B05)/(B08+B05) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2091 بكسل صالح من 2091 (محجوب بالغيوم 0؛ وسيط 0.056، p10 -0.108، p90 0.205) · مشهد S2A_T36RUV_20261228T084255_L2A · غيوم المشهد 12% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -710,7 +710,7 @@
           "cloudCoverPct": 12,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.247Z",
+          "asOf": "2026-12-31T01:12:32.173Z",
           "computation": "((B08-B04)/(B08+B04+0.5))*1.5 — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2091 بكسل صالح من 2091 (محجوب بالغيوم 0؛ وسيط 0.065، p10 0.025، p90 0.143) · مشهد S2A_T36RUV_20261228T084255_L2A · غيوم المشهد 12%"
         },
@@ -726,7 +726,7 @@
           "cloudCoverPct": 12,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.247Z",
+          "asOf": "2026-12-31T01:12:32.173Z",
           "computation": "2.5*(B08-B04)/(B08+6*B04-7.5*B02+1) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2090 بكسل صالح من 2091 (محجوب بالغيوم 0؛ وسيط 0.064، p10 0.024، p90 0.141) · مشهد S2A_T36RUV_20261228T084255_L2A · غيوم المشهد 12%"
         }
@@ -747,7 +747,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.386Z",
+          "asOf": "2026-12-31T01:12:32.279Z",
           "computation": "(B08-B04)/(B08+B04) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2067 بكسل صالح من 2067 (محجوب بالغيوم 0؛ وسيط 0.111، p10 0.036، p90 0.292) · مشهد S2C_T36RVN_20261220T083302_L2A · غيوم المشهد 1%"
         },
@@ -763,7 +763,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.386Z",
+          "asOf": "2026-12-31T01:12:32.279Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2067 بكسل صالح من 2067 (محجوب بالغيوم 0؛ وسيط -0.057، p10 -0.235، p90 0.061) · مشهد S2C_T36RVN_20261220T083302_L2A · غيوم المشهد 1% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -779,7 +779,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.386Z",
+          "asOf": "2026-12-31T01:12:32.279Z",
           "computation": "(B03-B08)/(B03+B08) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2067 بكسل صالح من 2067 (محجوب بالغيوم 0؛ وسيط -0.234، p10 -0.405، p90 -0.145) · مشهد S2C_T36RVN_20261220T083302_L2A · غيوم المشهد 1%"
         },
@@ -795,7 +795,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.386Z",
+          "asOf": "2026-12-31T01:12:32.279Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2067 بكسل صالح من 2067 (محجوب بالغيوم 0؛ وسيط -0.057، p10 -0.235، p90 0.061) · مشهد S2C_T36RVN_20261220T083302_L2A · غيوم المشهد 1% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -811,7 +811,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.386Z",
+          "asOf": "2026-12-31T01:12:32.279Z",
           "computation": "(B08-B05)/(B08+B05) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2067 بكسل صالح من 2067 (محجوب بالغيوم 0؛ وسيط 0.079، p10 -0.09، p90 0.216) · مشهد S2C_T36RVN_20261220T083302_L2A · غيوم المشهد 1% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -827,7 +827,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.386Z",
+          "asOf": "2026-12-31T01:12:32.280Z",
           "computation": "((B08-B04)/(B08+B04+0.5))*1.5 — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2067 بكسل صالح من 2067 (محجوب بالغيوم 0؛ وسيط 0.062، p10 0.02، p90 0.145) · مشهد S2C_T36RVN_20261220T083302_L2A · غيوم المشهد 1%"
         },
@@ -843,7 +843,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:45.386Z",
+          "asOf": "2026-12-31T01:12:32.280Z",
           "computation": "2.5*(B08-B04)/(B08+6*B04-7.5*B02+1) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 2067 بكسل صالح من 2067 (محجوب بالغيوم 0؛ وسيط 0.059، p10 0.019، p90 0.136) · مشهد S2C_T36RVN_20261220T083302_L2A · غيوم المشهد 1%"
         }
@@ -864,7 +864,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:48.448Z",
+          "asOf": "2026-12-31T01:12:34.538Z",
           "computation": "(B08-B04)/(B08+B04) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 209411 بكسل صالح من 209411 (محجوب بالغيوم 0؛ وسيط 0.067، p10 0.055، p90 0.075) · مشهد S2A_T35RQP_20261228T084255_L2A · غيوم المشهد 0%"
         },
@@ -880,7 +880,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:48.448Z",
+          "asOf": "2026-12-31T01:12:34.538Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 209411 بكسل صالح من 209411 (محجوب بالغيوم 0؛ وسيط -0.093، p10 -0.114، p90 -0.056) · مشهد S2A_T35RQP_20261228T084255_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -896,7 +896,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:48.448Z",
+          "asOf": "2026-12-31T01:12:34.538Z",
           "computation": "(B03-B08)/(B03+B08) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 209411 بكسل صالح من 209411 (محجوب بالغيوم 0؛ وسيط -0.209، p10 -0.233، p90 -0.196) · مشهد S2A_T35RQP_20261228T084255_L2A · غيوم المشهد 0%"
         },
@@ -912,7 +912,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:48.448Z",
+          "asOf": "2026-12-31T01:12:34.538Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 209411 بكسل صالح من 209411 (محجوب بالغيوم 0؛ وسيط -0.093، p10 -0.114، p90 -0.056) · مشهد S2A_T35RQP_20261228T084255_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -928,7 +928,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:48.448Z",
+          "asOf": "2026-12-31T01:12:34.538Z",
           "computation": "(B08-B05)/(B08+B05) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 209411 بكسل صالح من 209411 (محجوب بالغيوم 0؛ وسيط 0.016، p10 -0.002، p90 0.029) · مشهد S2A_T35RQP_20261228T084255_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -944,7 +944,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:48.448Z",
+          "asOf": "2026-12-31T01:12:34.538Z",
           "computation": "((B08-B04)/(B08+B04+0.5))*1.5 — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 209411 بكسل صالح من 209411 (محجوب بالغيوم 0؛ وسيط 0.065، p10 0.054، p90 0.072) · مشهد S2A_T35RQP_20261228T084255_L2A · غيوم المشهد 0%"
         },
@@ -960,7 +960,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:48.448Z",
+          "asOf": "2026-12-31T01:12:34.538Z",
           "computation": "2.5*(B08-B04)/(B08+6*B04-7.5*B02+1) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 209411 بكسل صالح من 209411 (محجوب بالغيوم 0؛ وسيط 0.061، p10 0.051، p90 0.069) · مشهد S2A_T35RQP_20261228T084255_L2A · غيوم المشهد 0%"
         }
@@ -981,7 +981,7 @@
           "cloudCoverPct": 3,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:47.281Z",
+          "asOf": "2026-12-31T01:12:35.983Z",
           "computation": "(B08-B04)/(B08+B04) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 164299 بكسل صالح من 167269 (محجوب بالغيوم 2880؛ وسيط 0.079، p10 0.057، p90 0.407) · مشهد S2A_T35RNK_20261228T084255_L2A · غيوم المشهد 3%"
         },
@@ -997,7 +997,7 @@
           "cloudCoverPct": 3,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:47.281Z",
+          "asOf": "2026-12-31T01:12:35.983Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 164389 بكسل صالح من 167269 (محجوب بالغيوم 2880؛ وسيط -0.073، p10 -0.115، p90 0.078) · مشهد S2A_T35RNK_20261228T084255_L2A · غيوم المشهد 3% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1013,7 +1013,7 @@
           "cloudCoverPct": 3,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:47.281Z",
+          "asOf": "2026-12-31T01:12:35.983Z",
           "computation": "(B03-B08)/(B03+B08) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 164386 بكسل صالح من 167269 (محجوب بالغيوم 2880؛ وسيط -0.183، p10 -0.517، p90 -0.145) · مشهد S2A_T35RNK_20261228T084255_L2A · غيوم المشهد 3%"
         },
@@ -1029,7 +1029,7 @@
           "cloudCoverPct": 3,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:47.281Z",
+          "asOf": "2026-12-31T01:12:35.983Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 164389 بكسل صالح من 167269 (محجوب بالغيوم 2880؛ وسيط -0.073، p10 -0.115، p90 0.078) · مشهد S2A_T35RNK_20261228T084255_L2A · غيوم المشهد 3% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1045,7 +1045,7 @@
           "cloudCoverPct": 3,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:47.281Z",
+          "asOf": "2026-12-31T01:12:35.983Z",
           "computation": "(B08-B05)/(B08+B05) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 164385 بكسل صالح من 167269 (محجوب بالغيوم 2880؛ وسيط 0.032، p10 0.003، p90 0.26) · مشهد S2A_T35RNK_20261228T084255_L2A · غيوم المشهد 3% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1061,7 +1061,7 @@
           "cloudCoverPct": 3,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:47.281Z",
+          "asOf": "2026-12-31T01:12:35.983Z",
           "computation": "((B08-B04)/(B08+B04+0.5))*1.5 — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 164389 بكسل صالح من 167269 (محجوب بالغيوم 2880؛ وسيط 0.078، p10 0.058، p90 0.31) · مشهد S2A_T35RNK_20261228T084255_L2A · غيوم المشهد 3%"
         },
@@ -1077,7 +1077,7 @@
           "cloudCoverPct": 3,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:47.281Z",
+          "asOf": "2026-12-31T01:12:35.983Z",
           "computation": "2.5*(B08-B04)/(B08+6*B04-7.5*B02+1) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 164385 بكسل صالح من 167269 (محجوب بالغيوم 2880؛ وسيط 0.083، p10 0.064، p90 0.288) · مشهد S2A_T35RNK_20261228T084255_L2A · غيوم المشهد 3%"
         }
@@ -1098,7 +1098,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:49.082Z",
+          "asOf": "2026-12-31T01:12:36.551Z",
           "computation": "(B08-B04)/(B08+B04) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 125511 بكسل صالح من 125511 (محجوب بالغيوم 0؛ وسيط 0.129، p10 0.072، p90 0.597) · مشهد S2B_T36RUR_20261228T083748_L2A · غيوم المشهد 0%"
         },
@@ -1114,7 +1114,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:49.082Z",
+          "asOf": "2026-12-31T01:12:36.551Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 125511 بكسل صالح من 125511 (محجوب بالغيوم 0؛ وسيط -0.041، p10 -0.106، p90 0.229) · مشهد S2B_T36RUR_20261228T083748_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1130,7 +1130,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:49.082Z",
+          "asOf": "2026-12-31T01:12:36.551Z",
           "computation": "(B03-B08)/(B03+B08) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 125511 بكسل صالح من 125511 (محجوب بالغيوم 0؛ وسيط -0.29، p10 -0.587، p90 -0.201) · مشهد S2B_T36RUR_20261228T083748_L2A · غيوم المشهد 0%"
         },
@@ -1146,7 +1146,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:49.082Z",
+          "asOf": "2026-12-31T01:12:36.551Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 125511 بكسل صالح من 125511 (محجوب بالغيوم 0؛ وسيط -0.041، p10 -0.106، p90 0.229) · مشهد S2B_T36RUR_20261228T083748_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1162,7 +1162,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:49.082Z",
+          "asOf": "2026-12-31T01:12:36.551Z",
           "computation": "(B08-B05)/(B08+B05) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 125511 بكسل صالح من 125511 (محجوب بالغيوم 0؛ وسيط 0.084، p10 0.02، p90 0.407) · مشهد S2B_T36RUR_20261228T083748_L2A · غيوم المشهد 0% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1178,7 +1178,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:49.082Z",
+          "asOf": "2026-12-31T01:12:36.551Z",
           "computation": "((B08-B04)/(B08+B04+0.5))*1.5 — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 125511 بكسل صالح من 125511 (محجوب بالغيوم 0؛ وسيط 0.107، p10 0.07، p90 0.415) · مشهد S2B_T36RUR_20261228T083748_L2A · غيوم المشهد 0%"
         },
@@ -1194,7 +1194,7 @@
           "cloudCoverPct": 0,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:49.082Z",
+          "asOf": "2026-12-31T01:12:36.551Z",
           "computation": "2.5*(B08-B04)/(B08+6*B04-7.5*B02+1) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 125510 بكسل صالح من 125511 (محجوب بالغيوم 0؛ وسيط 0.102، p10 0.07، p90 0.442) · مشهد S2B_T36RUR_20261228T083748_L2A · غيوم المشهد 0%"
         }
@@ -1215,7 +1215,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:50.804Z",
+          "asOf": "2026-12-31T01:12:38.232Z",
           "computation": "(B08-B04)/(B08+B04) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 248237 بكسل صالح من 248237 (محجوب بالغيوم 0؛ وسيط 0.324، p10 0.037، p90 0.708) · مشهد S2C_T36RVQ_20261230T083233_L2A · غيوم المشهد 1%"
         },
@@ -1231,7 +1231,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:50.804Z",
+          "asOf": "2026-12-31T01:12:38.232Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 248237 بكسل صالح من 248237 (محجوب بالغيوم 0؛ وسيط 0.086، p10 -0.146، p90 0.372) · مشهد S2C_T36RVQ_20261230T083233_L2A · غيوم المشهد 1% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1247,7 +1247,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:50.804Z",
+          "asOf": "2026-12-31T01:12:38.232Z",
           "computation": "(B03-B08)/(B03+B08) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 248237 بكسل صالح من 248237 (محجوب بالغيوم 0؛ وسيط -0.387، p10 -0.64، p90 -0.11) · مشهد S2C_T36RVQ_20261230T083233_L2A · غيوم المشهد 1%"
         },
@@ -1263,7 +1263,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:50.804Z",
+          "asOf": "2026-12-31T01:12:38.232Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 248237 بكسل صالح من 248237 (محجوب بالغيوم 0؛ وسيط 0.086، p10 -0.146، p90 0.372) · مشهد S2C_T36RVQ_20261230T083233_L2A · غيوم المشهد 1% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1279,7 +1279,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:50.804Z",
+          "asOf": "2026-12-31T01:12:38.232Z",
           "computation": "(B08-B05)/(B08+B05) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 248237 بكسل صالح من 248237 (محجوب بالغيوم 0؛ وسيط 0.211، p10 -0.082، p90 0.458) · مشهد S2C_T36RVQ_20261230T083233_L2A · غيوم المشهد 1% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1295,7 +1295,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:50.804Z",
+          "asOf": "2026-12-31T01:12:38.232Z",
           "computation": "((B08-B04)/(B08+B04+0.5))*1.5 — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 248237 بكسل صالح من 248237 (محجوب بالغيوم 0؛ وسيط 0.19، p10 0.019، p90 0.489) · مشهد S2C_T36RVQ_20261230T083233_L2A · غيوم المشهد 1%"
         },
@@ -1311,7 +1311,7 @@
           "cloudCoverPct": 1,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:50.804Z",
+          "asOf": "2026-12-31T01:12:38.232Z",
           "computation": "2.5*(B08-B04)/(B08+6*B04-7.5*B02+1) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 248235 بكسل صالح من 248237 (محجوب بالغيوم 0؛ وسيط 0.192، p10 0.019، p90 0.547) · مشهد S2C_T36RVQ_20261230T083233_L2A · غيوم المشهد 1%"
         }
@@ -1332,7 +1332,7 @@
           "cloudCoverPct": 15,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:51.938Z",
+          "asOf": "2026-12-31T01:12:39.577Z",
           "computation": "(B08-B04)/(B08+B04) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 146461 بكسل صالح من 146461 (محجوب بالغيوم 0؛ وسيط 0.083، p10 0.075، p90 0.091) · مشهد S2B_T36RWU_20261225T082713_L2A · غيوم المشهد 15%"
         },
@@ -1348,7 +1348,7 @@
           "cloudCoverPct": 15,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:51.938Z",
+          "asOf": "2026-12-31T01:12:39.577Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 146461 بكسل صالح من 146461 (محجوب بالغيوم 0؛ وسيط -0.091، p10 -0.108، p90 -0.075) · مشهد S2B_T36RWU_20261225T082713_L2A · غيوم المشهد 15% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1364,7 +1364,7 @@
           "cloudCoverPct": 15,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:51.938Z",
+          "asOf": "2026-12-31T01:12:39.577Z",
           "computation": "(B03-B08)/(B03+B08) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 146461 بكسل صالح من 146461 (محجوب بالغيوم 0؛ وسيط -0.237، p10 -0.25، p90 -0.226) · مشهد S2B_T36RWU_20261225T082713_L2A · غيوم المشهد 15%"
         },
@@ -1380,7 +1380,7 @@
           "cloudCoverPct": 15,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:51.938Z",
+          "asOf": "2026-12-31T01:12:39.577Z",
           "computation": "(B08-B11)/(B08+B11) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 146461 بكسل صالح من 146461 (محجوب بالغيوم 0؛ وسيط -0.091، p10 -0.108، p90 -0.075) · مشهد S2B_T36RWU_20261225T082713_L2A · غيوم المشهد 15% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1396,7 +1396,7 @@
           "cloudCoverPct": 15,
           "resolutionM": 20,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:51.938Z",
+          "asOf": "2026-12-31T01:12:39.577Z",
           "computation": "(B08-B05)/(B08+B05) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 146461 بكسل صالح من 146461 (محجوب بالغيوم 0؛ وسيط 0.04، p10 0.026، p90 0.053) · مشهد S2B_T36RWU_20261225T082713_L2A · غيوم المشهد 15% · النطاق 20م أُعيد تشكيله لأقرب جار على شبكة 10م"
         },
@@ -1412,7 +1412,7 @@
           "cloudCoverPct": 15,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:51.938Z",
+          "asOf": "2026-12-31T01:12:39.577Z",
           "computation": "((B08-B04)/(B08+B04+0.5))*1.5 — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 146461 بكسل صالح من 146461 (محجوب بالغيوم 0؛ وسيط 0.085، p10 0.077، p90 0.092) · مشهد S2B_T36RWU_20261225T082713_L2A · غيوم المشهد 15%"
         },
@@ -1428,7 +1428,7 @@
           "cloudCoverPct": 15,
           "resolutionM": 10,
           "quality": "measured",
-          "asOf": "2026-12-30T20:51:51.938Z",
+          "asOf": "2026-12-31T01:12:39.577Z",
           "computation": "2.5*(B08-B04)/(B08+6*B04-7.5*B02+1) — Earth Search STAC (sentinel-2-c1-l2a) COG per-pixel mean over the parcel polygon, SCL cloud-masked, reflectance scale/offset from raster:bands",
           "note": "قياس حقيقي على القطعة من Earth Search: 146461 بكسل صالح من 146461 (محجوب بالغيوم 0؛ وسيط 0.078، p10 0.072، p90 0.086) · مشهد S2B_T36RWU_20261225T082713_L2A · غيوم المشهد 15%"
         }
