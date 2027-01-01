@@ -4,8 +4,8 @@
  "declared_global_accuracy": 0.738,
  "quality": "model-estimate",
  "offset_correction": "subtract 1000 DN when processing baseline >= 04.00",
- "generated_at": "2027-01-01T01:51:23Z",
- "elapsed_s": 66.9,
+ "generated_at": "2027-01-01T21:47:54Z",
+ "elapsed_s": 82.5,
  "parcels": [
   {
    "farm": "مزرعتي 1",
@@ -46,9 +46,9 @@
   },
   {
    "farm": "مزرعة كفر الشيخ (50 فدان)",
-   "scene": "S2A_36RUV_20261228_1_L1C",
-   "datetime": "2026-12-28T08:51:31.547000Z",
-   "cloud_pct": 8.38664690644966,
+   "scene": "S2B_36RUV_20261231_0_L1C",
+   "datetime": "2026-12-31T08:51:35.794000Z",
+   "cloud_pct": 0.955587750985159,
    "processing_baseline": 5.13,
    "offset_1000_applied": true,
    "grid": [
@@ -68,17 +68,17 @@
     "snow_and_ice": 0.0
    },
    "mean_probability": {
-    "water": 0.0407,
-    "trees": 0.037,
+    "water": 0.0355,
+    "trees": 0.035,
     "grass": 0.0297,
     "flooded_vegetation": 0.0318,
-    "crops": 0.0316,
-    "shrub_and_scrub": 0.0415,
-    "built": 0.7072,
-    "bare": 0.0457,
-    "snow_and_ice": 0.0348
+    "crops": 0.0303,
+    "shrub_and_scrub": 0.0395,
+    "built": 0.7188,
+    "bare": 0.0449,
+    "snow_and_ice": 0.0346
    },
-   "mean_confidence": 0.7072,
+   "mean_confidence": 0.7188,
    "dominant": "built"
   },
   {
@@ -231,9 +231,9 @@
   },
   {
    "farm": "مزرعة المثلث الذهبي",
-   "scene": "S2C_36RVQ_20261230_0_L1C",
-   "datetime": "2026-12-30T08:32:52.457000Z",
-   "cloud_pct": 0.229951638759042,
+   "scene": "S2A_36RVP_20270101_0_L1C",
+   "datetime": "2027-01-01T08:33:02.619000Z",
+   "cloud_pct": 10.9247715552068,
    "processing_baseline": 5.13,
    "offset_1000_applied": true,
    "grid": [
@@ -242,35 +242,35 @@
    ],
    "parcel_pixels": 250831,
    "fractions_argmax": {
-    "water": 0.1084,
-    "trees": 0.0066,
-    "grass": 0.02,
-    "flooded_vegetation": 0.003,
-    "crops": 0.4057,
-    "shrub_and_scrub": 0.0037,
-    "built": 0.4264,
-    "bare": 0.0261,
+    "water": 0.1155,
+    "trees": 0.022,
+    "grass": 0.0048,
+    "flooded_vegetation": 0.0003,
+    "crops": 0.3866,
+    "shrub_and_scrub": 0.0021,
+    "built": 0.4515,
+    "bare": 0.0172,
     "snow_and_ice": 0.0
    },
    "mean_probability": {
-    "water": 0.1105,
-    "trees": 0.0645,
-    "grass": 0.0768,
-    "flooded_vegetation": 0.0423,
-    "crops": 0.2396,
-    "shrub_and_scrub": 0.0611,
-    "built": 0.299,
-    "bare": 0.0631,
-    "snow_and_ice": 0.0432
+    "water": 0.1137,
+    "trees": 0.0742,
+    "grass": 0.0654,
+    "flooded_vegetation": 0.0402,
+    "crops": 0.2235,
+    "shrub_and_scrub": 0.0554,
+    "built": 0.3293,
+    "bare": 0.056,
+    "snow_and_ice": 0.0423
    },
-   "mean_confidence": 0.536,
+   "mean_confidence": 0.5443,
    "dominant": "built"
   },
   {
    "farm": "مزرعة وسط سيناء الواعدة",
-   "scene": "S2C_36RWV_20261230_0_L1C",
-   "datetime": "2026-12-30T08:31:36.349000Z",
-   "cloud_pct": 17.1153137320407,
+   "scene": "S2A_36RWU_20270101_0_L1C",
+   "datetime": "2027-01-01T08:31:46.692000Z",
+   "cloud_pct": 0.0116624948820669,
    "processing_baseline": 5.13,
    "offset_1000_applied": true,
    "grid": [
@@ -285,23 +285,23 @@
     "flooded_vegetation": 0.0,
     "crops": 0.0,
     "shrub_and_scrub": 0.0,
-    "built": 0.0014,
-    "bare": 0.2323,
-    "snow_and_ice": 0.7663
+    "built": 0.0,
+    "bare": 1.0,
+    "snow_and_ice": 0.0
    },
    "mean_probability": {
-    "water": 0.0436,
-    "trees": 0.047,
-    "grass": 0.0266,
-    "flooded_vegetation": 0.0338,
-    "crops": 0.0478,
-    "shrub_and_scrub": 0.0248,
-    "built": 0.0773,
-    "bare": 0.296,
-    "snow_and_ice": 0.4031
+    "water": 0.0258,
+    "trees": 0.0234,
+    "grass": 0.0312,
+    "flooded_vegetation": 0.0256,
+    "crops": 0.0678,
+    "shrub_and_scrub": 0.0974,
+    "built": 0.0427,
+    "bare": 0.5966,
+    "snow_and_ice": 0.0896
    },
-   "mean_confidence": 0.4355,
-   "dominant": "snow_and_ice"
+   "mean_confidence": 0.5966,
+   "dominant": "bare"
   }
  ],
  "failures": []
