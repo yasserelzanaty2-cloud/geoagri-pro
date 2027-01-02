@@ -4,14 +4,14 @@
  "declared_global_accuracy": 0.738,
  "quality": "model-estimate",
  "offset_correction": "subtract 1000 DN when processing baseline >= 04.00",
- "generated_at": "2027-01-02T01:46:05Z",
- "elapsed_s": 76.3,
+ "generated_at": "2027-01-02T19:58:25Z",
+ "elapsed_s": 68.2,
  "parcels": [
   {
    "farm": "مزرعتي 1",
-   "scene": "S2B_36RTT_20261228_0_L1C",
-   "datetime": "2026-12-28T08:42:12.497000Z",
-   "cloud_pct": 0,
+   "scene": "S2C_36RTT_20270102_0_L1C",
+   "datetime": "2027-01-02T08:42:11.822000Z",
+   "cloud_pct": 0.0105767982633072,
    "processing_baseline": 5.13,
    "offset_1000_applied": true,
    "grid": [
@@ -20,28 +20,28 @@
    ],
    "parcel_pixels": 10508,
    "fractions_argmax": {
-    "water": 0.0027,
-    "trees": 0.0,
+    "water": 0.0022,
+    "trees": 0.0118,
     "grass": 0.0,
     "flooded_vegetation": 0.0,
-    "crops": 0.788,
-    "shrub_and_scrub": 0.0344,
-    "built": 0.0668,
-    "bare": 0.1082,
+    "crops": 0.7334,
+    "shrub_and_scrub": 0.1324,
+    "built": 0.0174,
+    "bare": 0.1028,
     "snow_and_ice": 0.0
    },
    "mean_probability": {
-    "water": 0.0364,
-    "trees": 0.0611,
-    "grass": 0.0437,
-    "flooded_vegetation": 0.033,
-    "crops": 0.4015,
-    "shrub_and_scrub": 0.132,
-    "built": 0.1049,
-    "bare": 0.1405,
-    "snow_and_ice": 0.0469
+    "water": 0.0361,
+    "trees": 0.0625,
+    "grass": 0.0647,
+    "flooded_vegetation": 0.0363,
+    "crops": 0.387,
+    "shrub_and_scrub": 0.168,
+    "built": 0.0583,
+    "bare": 0.135,
+    "snow_and_ice": 0.0521
    },
-   "mean_confidence": 0.4502,
+   "mean_confidence": 0.4349,
    "dominant": "crops"
   },
   {
@@ -194,9 +194,9 @@
   },
   {
    "farm": "مزرعة وادي الأسيوطي",
-   "scene": "S2B_36RUR_20261228_0_L1C",
-   "datetime": "2026-12-28T08:42:38.076000Z",
-   "cloud_pct": 0,
+   "scene": "S2C_36RUR_20270102_0_L1C",
+   "datetime": "2027-01-02T08:42:37.383000Z",
+   "cloud_pct": 15.4883693152976,
    "processing_baseline": 5.13,
    "offset_1000_applied": true,
    "grid": [
@@ -206,28 +206,28 @@
    "parcel_pixels": 125511,
    "fractions_argmax": {
     "water": 0.0,
-    "trees": 0.0003,
-    "grass": 0.0,
+    "trees": 0.0072,
+    "grass": 0.0002,
     "flooded_vegetation": 0.0,
-    "crops": 0.4939,
-    "shrub_and_scrub": 0.005,
-    "built": 0.0123,
-    "bare": 0.4882,
-    "snow_and_ice": 0.0003
+    "crops": 0.4565,
+    "shrub_and_scrub": 0.0154,
+    "built": 0.0107,
+    "bare": 0.5082,
+    "snow_and_ice": 0.0019
    },
    "mean_probability": {
-    "water": 0.0369,
-    "trees": 0.0456,
-    "grass": 0.0443,
-    "flooded_vegetation": 0.0341,
-    "crops": 0.2916,
-    "shrub_and_scrub": 0.0925,
-    "built": 0.0784,
-    "bare": 0.2971,
-    "snow_and_ice": 0.0796
+    "water": 0.0366,
+    "trees": 0.0544,
+    "grass": 0.0551,
+    "flooded_vegetation": 0.0361,
+    "crops": 0.2622,
+    "shrub_and_scrub": 0.1081,
+    "built": 0.0701,
+    "bare": 0.2929,
+    "snow_and_ice": 0.0845
    },
-   "mean_confidence": 0.5114,
-   "dominant": "crops"
+   "mean_confidence": 0.4806,
+   "dominant": "bare"
   },
   {
    "farm": "مزرعة المثلث الذهبي",
